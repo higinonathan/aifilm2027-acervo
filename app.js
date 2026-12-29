@@ -5,6 +5,7 @@
   let activeCat = 'All';
   let searchQuery = '';
   let activeMediaTab = 'videos';
+  let videoObserver = null;
 
   const esc = (s) =>
     String(s ?? '')
@@ -28,10 +29,48 @@
     }).catch(() => {});
   }
 
-  // 1. COVER COLLAGE (4 featured real visuals)
+  // Smooth lazy autoplay for all inline <video data-auto="1"> elements
+  function setupVideoObserver() {
+    if (videoObserver) videoObserver.disconnect();
+    const videos = document.querySelectorAll('video[data-auto="1"]');
+    if (!('IntersectionObserver' in window)) {
+      videos.forEach((v) => {
+        if (!v.src && v.dataset.src) v.src = v.dataset.src;
+        v.play().catch(() => {});
+      });
+      return;
+    }
+    videoObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const v = entry.target;
+          if (entry.isIntersecting) {
+            if (!v.getAttribute('src') && v.dataset.src) {
+              v.setAttribute('src', v.dataset.src);
+            }
+            v.play().catch(() => {});
+          } else {
+            v.pause();
+          }
+        });
+      },
+      { rootMargin: '180px 0px', threshold: 0.05 }
+    );
+    videos.forEach((v) => videoObserver.observe(v));
+  }
+
+  function mediaBlock(l, eager = false) {
+    const vidSrc = l.webVideo || l.mediaRemote;
+    if (l.mediaType === 'video' && vidSrc) {
+      return `<video data-auto="1" ${eager ? `src="${esc(vidSrc)}"` : `data-src="${esc(vidSrc)}"`} poster="${esc(l.poster || '')}" autoplay muted loop playsinline preload="${eager ? 'metadata' : 'none'}"></video>`;
+    }
+    return `<img src="${esc(l.poster)}" alt="${esc(l.title)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async" />`;
+  }
+
+  // 1. COVER COLLAGE (4 featured LIVE video lessons)
   function renderCover() {
     const collageEl = document.getElementById('cover-collage');
-    const featuredIdx = [0, 1, 2, 10];
+    const featuredIdx = [0, 3, 9, 10]; // All 4 have local web videos
     collageEl.innerHTML = featuredIdx
       .map((i) => C.lessons[i])
       .filter(Boolean)
@@ -40,10 +79,12 @@
       <div class="mini-win" data-open-lesson="${l.index}">
         <div class="win-bar">
           <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
-          <div class="win-address">licao-${l.num} · ${esc(l.catPt)}</div>
+          <div class="win-address">lição-${l.num} · ${esc(l.catPt)}</div>
           <span class="win-badge">${esc(l.model)}</span>
         </div>
-        <img src="${esc(l.poster)}" alt="${esc(l.title)}" loading="eager" decoding="async" />
+        <div class="win-shot">
+          ${mediaBlock(l, true)}
+        </div>
       </div>`
       )
       .join('');
@@ -124,7 +165,7 @@
         </div>
         <div class="featured-body">
           <div class="win-shot">
-            <img src="${esc(l.poster)}" alt="${esc(l.title)}" loading="eager" decoding="async" />
+            ${mediaBlock(l, true)}
           </div>
           <div class="win-info">
             <h3 class="win-title"><span class="win-title-num">${l.num}</span>${esc(l.title)}</h3>
@@ -146,11 +187,11 @@
     <article class="win-card is-clickable" data-open-lesson="${l.index}">
       <div class="win-bar">
         <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
-        <div class="win-address">licao-${l.num} · ${esc(l.platform)}</div>
+        <div class="win-address">lição-${l.num} · ${esc(l.platform)}</div>
         <span class="win-badge">${esc(l.tag || mediaTag)}</span>
       </div>
       <div class="win-shot">
-        <img src="${esc(l.poster)}" alt="${esc(l.title)}" loading="lazy" decoding="async" />
+        ${mediaBlock(l, false)}
       </div>
       <div class="win-info">
         <h3 class="win-title"><span class="win-title-num">${l.num}</span>${esc(l.title)}</h3>
@@ -178,9 +219,10 @@
 
     featEl.innerHTML = lessonCardHtml(list[0], true);
     gridEl.innerHTML = list.slice(1).map((l) => lessonCardHtml(l, false)).join('');
+    setupVideoObserver();
   }
 
-  // 4. REFERENCE SITES
+  // 4. REFERENCE SITES (with real local favicons/logos)
   function renderRefs() {
     const container = document.getElementById('refs-groups');
     const groupsOrder = [
@@ -212,7 +254,7 @@
               .join('')
               .toUpperCase();
             const iconHtml = f.icon
-              ? `<img src="${esc(f.icon)}" alt="${esc(f.name)}" />`
+              ? `<img src="${esc(f.icon)}" alt="${esc(f.name)}" loading="lazy" />`
               : esc(initials);
             return `
           <article class="win-card">
@@ -287,8 +329,9 @@
         return;
       }
       grid.innerHTML = items
-        .map(
-          (v) => `
+        .map((v) => {
+          const src = v.webVideo || v.url;
+          return `
         <article class="win-card">
           <div class="win-bar">
             <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
@@ -297,18 +340,19 @@
           </div>
           <div class="win-shot">
             <video controls preload="none" playsinline poster="${esc(v.poster || '')}">
-              <source src="${esc(v.url)}" type="video/mp4" />
+              <source src="${esc(src)}" type="video/mp4" />
             </video>
           </div>
           <div class="win-info">
             <h3 class="win-title">${esc(v.title)}</h3>
             <div class="media-actions">
-              <a class="btn-link is-primary" href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">Baixar MP4 original</a>
+              <a class="btn-link is-primary" href="${esc(src)}" download>Baixar MP4 leve</a>
+              <a class="btn-link" href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">Original HD</a>
               <button type="button" class="btn-link" data-copy="${esc(v.url)}">Copiar URL</button>
             </div>
           </div>
-        </article>`
-        )
+        </article>`;
+        })
         .join('');
     } else if (activeMediaTab === 'images') {
       const items = C.media.images.filter((im) => !searchQuery || norm(im.name).includes(searchQuery));
@@ -339,8 +383,9 @@
         .join('');
     } else {
       grid.innerHTML = C.heroReel
-        .map(
-          (r) => `
+        .map((r) => {
+          const src = r.webVideo || r.src;
+          return `
         <article class="win-card">
           <div class="win-bar">
             <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
@@ -349,17 +394,18 @@
           </div>
           <div class="win-shot">
             <video controls preload="none" playsinline poster="${esc(r.poster || '')}">
-              <source src="${esc(r.src)}" type="video/mp4" />
+              <source src="${esc(src)}" type="video/mp4" />
             </video>
           </div>
           <div class="win-info">
             <h3 class="win-title">${esc(r.label)}</h3>
             <div class="media-actions">
-              <a class="btn-link is-primary" href="${esc(r.src)}" target="_blank" rel="noopener noreferrer">Baixar MP4 original</a>
+              <a class="btn-link is-primary" href="${esc(src)}" download>Baixar MP4 leve</a>
+              <a class="btn-link" href="${esc(r.src)}" target="_blank" rel="noopener noreferrer">Original HD</a>
             </div>
           </div>
-        </article>`
-        )
+        </article>`;
+        })
         .join('');
     }
   }
@@ -373,9 +419,10 @@
     const l = C.lessons.find((x) => x.index === Number(index));
     if (!l) return;
     modalAddr.textContent = `aifilm2027.xyz/#lesson-${l.num} · ${l.model}`;
+    const vidSrc = l.webVideo || l.mediaRemote;
     const mediaHtml =
       l.mediaType === 'video'
-        ? `<video controls playsinline poster="${esc(l.poster || '')}"><source src="${esc(l.mediaRemote)}" type="video/mp4" /></video>`
+        ? `<video controls autoplay playsinline poster="${esc(l.poster || '')}"><source src="${esc(vidSrc)}" type="video/mp4" /></video>`
         : `<img src="${esc(l.poster)}" alt="${esc(l.title)}" />`;
 
     const stepsHtml = l.steps.length
@@ -394,14 +441,14 @@
 
     const practiceHtml = l.practicePrompt
       ? `<div class="modal-panel">
-          <div class="prompt-head"><h3>Prompt de prática</h3><button type="button" class="btn-link is-primary" data-copy-id="practice-prompt">Copiar prompt</button></div>
+          <div class="prompt-head"><h3>Prompt de prática (original em inglês)</h3><button type="button" class="btn-link is-primary" data-copy-id="practice-prompt">Copiar prompt</button></div>
           <pre class="prompt-pre" id="practice-prompt">${esc(l.practicePrompt)}</pre>
         </div>`
       : '';
 
     const fullHtml = l.fullPrompt
       ? `<div class="modal-panel">
-          <div class="prompt-head"><h3>Prompt completo da cena original</h3><button type="button" class="btn-link is-primary" data-copy-id="full-prompt">Copiar prompt</button></div>
+          <div class="prompt-head"><h3>Prompt completo da cena (original em inglês)</h3><button type="button" class="btn-link is-primary" data-copy-id="full-prompt">Copiar prompt</button></div>
           <pre class="prompt-pre" id="full-prompt">${esc(l.fullPrompt)}</pre>
         </div>`
       : '';
@@ -419,7 +466,7 @@
       </div>
       <div class="modal-media">${mediaHtml}</div>
       <div class="media-actions">
-        ${l.mediaType === 'video' ? `<a class="btn-link is-primary" href="${esc(l.mediaRemote)}" target="_blank" rel="noopener noreferrer">Baixar vídeo original (MP4)</a>` : `<a class="btn-link is-primary" href="${esc(l.poster)}" download>Baixar imagem</a>`}
+        ${l.mediaType === 'video' ? `<a class="btn-link is-primary" href="${esc(vidSrc)}" download>Baixar vídeo MP4</a><a class="btn-link" href="${esc(l.mediaRemote)}" target="_blank" rel="noopener noreferrer">Original HD (CDN)</a>` : `<a class="btn-link is-primary" href="${esc(l.poster)}" download>Baixar imagem</a>`}
         ${l.url ? `<a class="btn-link" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">Abrir ferramenta (${esc(l.platform)})</a>` : ''}
       </div>
       ${stepsHtml}
@@ -497,4 +544,5 @@
   renderRefs();
   renderRepos();
   renderGallery();
+  setupVideoObserver();
 })();

@@ -1,0 +1,974 @@
+
+
+<!--Load custom tag for techniques nav items + settings -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+
+<head>
+      <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62LGRC1HW2"></script>
+    <script>
+      var host = window.location.hostname;
+      if(host != "127.0.0.1"){
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62LGRC1HW2');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> 404 | EyeCandy </title>
+    <meta name="description" content="The visual technique library for visual technique lovers. Enjoy. Learn. Don't gatekeep.">
+    <meta name="keywords" content="Eyecandy">
+    <meta name="author" content="Jacobi Mehringer">
+
+    <!--OG Tags-->
+    
+    <meta property="og:site_name" content="Eyecandy">
+    <meta property="og:url" content="https://eyecannndy.com/favicon.ico">
+    <meta property="og:description" content="The visual technique library for visual technique lovers. Enjoy. Learn. Don't gatekeep.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://asset.eyecannndy.com/static/images/eyecandy-og.jpg">
+    <!--OG Tags-->
+
+    <link rel="icon shortcut" href="https://asset.eyecannndy.com/static/images/favicon.png">
+    <link rel="stylesheet" href="https://use.typekit.net/tdu6hrx.css">
+   
+    <link rel="stylesheet" type="text/css" href="https://asset.eyecannndy.com/static/css/main.77bb5cfd.css">
+    <link rel="stylesheet" type="text/css" href="https://asset.eyecannndy.com/static/css/custom.css">
+      
+    
+    
+    
+    
+
+</head>
+
+<body> 
+  <!--[if IE]>
+    <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+  <![endif]-->
+
+
+
+
+
+<header class="">
+  <div class="overlay-bg"></div>
+  <div class="inner">
+      <div class="left">
+          <div class="logo">
+            <a href="/">
+              <div class="icon-wrap">
+                <div class="eyes">
+                  <div class="iris">
+                      <div class="white"></div>
+                  </div>
+                </div>
+              </div>
+                
+              <div class="label">EYECANDY</div>
+            </a> </div>
+      </div>
+      
+        <div class="center">
+            <div class="search-container forDesktop">
+              <div class="inner-search inner-pages
+               
+               ">
+                <div class="input-text-wrap">
+                  <form method="POST" name="main-search-form" action="/search/">
+                      <input type="hidden" name="csrfmiddlewaretoken" value="ZVExMAp9BYAt0yYdPECV7q5tzkSX2Jqk5hMQiEm504wAaZlhYEEUC2ljy4w5O9hq">
+                        <div class="typed-js-wrap"><span class="typed-js-span"></span></div>
+                        <input type="hidden" id="search-keywords" data-string="'Search "title card"', 'Edgar Wright', 'Directors', 'Whip Pan', 'Dutch Angle'">
+                        <input class="search-input" type="text" 
+                        hx-post="/live-search-results/"
+                        hx-trigger="keyup changed delay:500ms" 
+                        hx-target="#live_search_results_forDesktop"
+                        hx-indicator="#spinner"
+                        name='q' 
+                        autocomplete="off"
+                        placeholder="">
+                        <img class="htmx-indicator spinner" id="spinner" src="https://asset.eyecannndy.com/static/images/spinner.gif">
+                        <button type="submit"> 
+                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30">
+                            <path d="M 13 3 C 7.4889971 3 3 7.4889971 3 13 C 3 18.511003 7.4889971 23 13 23 C 15.396508 23 17.597385 22.148986 19.322266 20.736328 L 25.292969 26.707031 A 1.0001 1.0001 0 1 0 26.707031 25.292969 L 20.736328 19.322266 C 22.148986 17.597385 23 15.396508 23 13 C 23 7.4889971 18.511003 3 13 3 z M 13 5 C 17.430123 5 21 8.5698774 21 13 C 21 17.430123 17.430123 21 13 21 C 8.5698774 21 5 17.430123 5 13 C 5 8.5698774 8.5698774 5 13 5 z" fill="#fc047c"/>
+                          </svg>
+                        </button>
+                        <div class="search-results-w" id="live_search_results_forDesktop">
+                          
+                        </div>
+                  </form>
+                </div>
+                
+                <div class="search-results-w">
+                  <ul>
+                    <li>
+                      <a href="javascript:;">
+                        <strong>Cinematographer:</strong>
+                        Christopher Nolan
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="categories-dropdown">
+              <div class="plus-icon-header toggleCategories"></div>
+            </div>
+        </div>
+      
+        <!-- center -->
+
+      <div class="right">
+          <ul>
+            
+
+              
+            <li>
+                <div class="icn">
+                  <a href="https://www.instagram.com/eyecannndy/" target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 806.88 806.18">
+                        <path
+                            d="m400.01,0C29.41,0,.39,29.01.39,399.46v7.25c0,370.45,29.02,399.46,399.62,399.46h7.26c370.6,0,399.62-29.01,399.62-399.46v-3.49C806.61,29.28,777.32,0,403.5,0h-3.49Zm-77.13,80.59h161.25c224.4,0,241.87,17.46,241.87,241.77v161.18c0,224.31-17.47,241.77-241.87,241.77h-161.25c-224.4,0-241.87-17.46-241.87-241.77v-161.18c0-224.31,17.47-241.77,241.87-241.77Zm282.18,80.59c-22.31,0-40.31,18.27-40.31,40.3s18.27,40.3,40.31,40.3,40.31-18.27,40.31-40.3-18.27-40.3-40.31-40.3Zm-201.83,40.3c-111.26,0-201.29,90.8-201.02,202.01,0,111.22,90.83,201.21,202.09,200.94,111.26,0,201.29-90.8,201.02-202.01s-90.83-201.21-202.09-200.94Zm0,80.59c66.65,0,120.93,53.73,121.2,120.62,0,66.62-53.75,120.89-120.67,121.16-66.92.27-120.93-53.73-121.2-120.62,0-66.62,53.75-120.89,120.67-121.16Z"
+                            fill="#fc087d">
+                        </path>
+                    </svg>
+                  </a>
+                </div>
+            </li>
+            <li>
+                <div class="icn"> <a title="" href="/account/dashboard/"> <svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 806.88 806.18">
+                            <path
+                                d="m611.7,457.99c-53.6,47.24-124.77,76.23-203.2,76.23-69.53,0-133.53-22.85-184.5-61.05-15.35-11.51-35.67-14.06-53.51-6.96C64.33,508.42,0,612.02,0,733.68v12.14c0,30.88,25.06,55.91,55.97,55.91h692.65c30.91,0,55.97-25.03,55.97-55.91v-12.14c0-130.01-73.51-239.92-192.9-275.7h0Zm-203.2,27.83c138.82,0,251.66-108.27,251.66-242.02S547.56,1.54,408.5,1.54s-251.42,108.5-251.42,242.26,112.83,242.02,251.42,242.02h0Z"
+                                fill="#fc087d"></path>
+                        </svg> </a> </div>
+            </li>
+            <li>
+                <div class="hamburger-icon"> <span></span> <span></span> <span></span> </div>
+            </li>
+          </ul>
+      </div>
+  </div>
+  
+
+  <div class="menu-overlay-container">
+    <div class="wrapper">
+      <div class="stretch-wrapper">
+        <div class="nav-cont">
+          <ul>
+            <li class="nav-animate-in"><a data-animation="link" href="/featured/"><span>FEATURED</span></a></li>
+            <li class="nav-animate-in"><a data-animation="link" href="/breakdowns/"><span>BREAK DOWNS</span></a></li>
+            <li class="nav-animate-in"><a data-animation="link" href="/resources/"><span>RESOURCES</span></a></li>
+            
+            <li class="catMobTrigger nav-animate-in"><a data-animation="link" href="javascript:;"><span>CATEGORIES</span></a></li>
+            <li class="nav-animate-in"><a data-animation="link" href="/leaderboard/"><span>Leaderboard</span></a></li>
+
+            
+            <li class="nav-animate-in"><a data-animation="link" href="/cdn-cgi/l/email-protection#bbd1dad8d4d9d2fbdec2ded8dad5d5d5dfc295d8d4d6"><span>SUBMISSIONS</span></a></li>
+            <li class="nav-animate-in"><a data-animation="link" target="_blank" href="https://open.spotify.com/playlist/3ERMS3KhDrn2Pvy0q2V1zk?si=QFIkDzSKR1CNmYFis1_Nfg"><span>PLAYLIST</span></a></li>
+
+            
+              <li class="nav-animate-in"><a data-animation="link" href="/account/login/"><span>Login</span></a></li>
+            
+            <li class="nav-animate-in lessTab"><a data-animation="link" target="_blank" href="https://www.instagram.com/eyecannndy/"><span>INSTAGRAM</span></a></li>
+
+          </ul>
+        </div>
+        <div class="mob-cat-wrap">
+          <div class="page-head-wrap">
+            <h1 class="page-head-txt">
+              Categories
+            </h1>
+          </div>
+          <ul>
+            
+              
+                <li class="nav-animate-in"><a href="/technique/aerial" onclick="gtag('event', 'Aerial - Tech Menu')">Aerial</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/trip" onclick="gtag('event', 'Altered state - Tech Menu')">Altered state</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/traditional" onclick="gtag('event', 'Animation - Tech Menu')">Animation</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/anthropomorphism" onclick="gtag('event', 'Anthropo - Tech Menu')">Anthropo</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/arc-movement" onclick="gtag('event', 'Arc - Tech Menu')">Arc</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/architexture" onclick="gtag('event', 'Architexture - Tech Menu')">Architexture</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/bolt-cam" onclick="gtag('event', 'Bolt Cam - Tech Menu')">Bolt Cam</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/boomerang" onclick="gtag('event', 'Boomerang - Tech Menu')">Boomerang</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/breakdown" onclick="gtag('event', 'BTS - Tech Menu')">BTS</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/bullet-time" onclick="gtag('event', 'Bullet Time - Tech Menu')">Bullet Time</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/camera-roll" onclick="gtag('event', 'Camera Roll - Tech Menu')">Camera Roll</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/central-framing" onclick="gtag('event', 'Central Framing - Tech Menu')">Central Framing</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/choreo" onclick="gtag('event', 'Choreo - Tech Menu')">Choreo</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/cinemagraph" onclick="gtag('event', 'Cinemagraph - Tech Menu')">Cinemagraph</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/close-up" onclick="gtag('event', 'Close-Up - Tech Menu')">Close-Up</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/collage" onclick="gtag('event', 'Collage - Tech Menu')">Collage</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/color-shift" onclick="gtag('event', 'Color Shift - Tech Menu')">Color Shift</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/conveyor" onclick="gtag('event', 'Conveyor - Tech Menu')">Conveyor</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/crash-transition" onclick="gtag('event', 'Crash cut - Tech Menu')">Crash cut</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/cut-ins" onclick="gtag('event', 'Cut-ins - Tech Menu')">Cut-ins</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/datamosh" onclick="gtag('event', 'Datamosh - Tech Menu')">Datamosh</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/model" onclick="gtag('event', 'Diorama - Tech Menu')">Diorama</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/distortions" onclick="gtag('event', 'Distortions - Tech Menu')">Distortions</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/dolly-shot" onclick="gtag('event', 'Dolly - Tech Menu')">Dolly</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/dolly-zoom" onclick="gtag('event', 'Dolly Zoom - Tech Menu')">Dolly Zoom</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/double-dolly" onclick="gtag('event', 'Double Dolly - Tech Menu')">Double Dolly</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/double-exposure" onclick="gtag('event', 'Double Exposure - Tech Menu')">Double Exposure</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/dreamcore" onclick="gtag('event', 'Dreamcore - Tech Menu')">Dreamcore</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/duplication" onclick="gtag('event', 'Duplication - Tech Menu')">Duplication</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/dutch-angle" onclick="gtag('event', 'Dutch Angle - Tech Menu')">Dutch Angle</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/dystopian" onclick="gtag('event', 'Dystopian - Tech Menu')">Dystopian</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/echo-printing" onclick="gtag('event', 'Echo print - Tech Menu')">Echo print</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/epiphany-shot" onclick="gtag('event', 'Epiphany - Tech Menu')">Epiphany</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/falling" onclick="gtag('event', 'Falling - Tech Menu')">Falling</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/undercranking" onclick="gtag('event', 'Fast Motion - Tech Menu')">Fast Motion</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/glitch" onclick="gtag('event', 'Feedback - Tech Menu')">Feedback</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/first-person-pov" onclick="gtag('event', 'First-Person - Tech Menu')">First-Person</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/fisheye" onclick="gtag('event', 'Fisheye - Tech Menu')">Fisheye</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/fixed-camera" onclick="gtag('event', 'Fixed Cam - Tech Menu')">Fixed Cam</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/flash-cut" onclick="gtag('event', 'Flash Cut - Tech Menu')">Flash Cut</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/digital-overlay" onclick="gtag('event', 'Floating UI - Tech Menu')">Floating UI</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/focal-shift" onclick="gtag('event', 'Focal shift - Tech Menu')">Focal shift</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/fourth-wall" onclick="gtag('event', 'Fourth Wall - Tech Menu')">Fourth Wall</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/fpv-drone" onclick="gtag('event', 'FPV Drone - Tech Menu')">FPV Drone</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/freeze-frame" onclick="gtag('event', 'Freeze Frame - Tech Menu')">Freeze Frame</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/generative" onclick="gtag('event', 'Generative - Tech Menu')">Generative</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/digital-gesture" onclick="gtag('event', 'Gesture - Tech Menu')">Gesture</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/ground-shot" onclick="gtag('event', 'Ground Level - Tech Menu')">Ground Level</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/halation" onclick="gtag('event', 'Halation - Tech Menu')">Halation</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/shaky-cam" onclick="gtag('event', 'Handheld - Tech Menu')">Handheld</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/hard-light" onclick="gtag('event', 'Hard Light - Tech Menu')">Hard Light</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/haze" onclick="gtag('event', 'Haze - Tech Menu')">Haze</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/high-angle" onclick="gtag('event', 'High Angle - Tech Menu')">High Angle</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/infinite" onclick="gtag('event', 'Infinite Loop - Tech Menu')">Infinite Loop</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/interview" onclick="gtag('event', 'Interview - Tech Menu')">Interview</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/jump-cut" onclick="gtag('event', 'Jump cut - Tech Menu')">Jump cut</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/kaleidoscope" onclick="gtag('event', 'Kaleidoscope - Tech Menu')">Kaleidoscope</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/lazy-susan" onclick="gtag('event', 'Lazy Susan - Tech Menu')">Lazy Susan</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/floating" onclick="gtag('event', 'Levitation - Tech Menu')">Levitation</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/light-flash" onclick="gtag('event', 'Light Flash - Tech Menu')">Light Flash</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/locked-on" onclick="gtag('event', 'Locked-On - Tech Menu')">Locked-On</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/low-angle" onclick="gtag('event', 'Low Angle - Tech Menu')">Low Angle</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/surrealism" onclick="gtag('event', 'Magical realism - Tech Menu')">Magical realism</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/magnification" onclick="gtag('event', 'Magnification - Tech Menu')">Magnification</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/masking" onclick="gtag('event', 'Masking - Tech Menu')">Masking</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/match-cut" onclick="gtag('event', 'Match Cut - Tech Menu')">Match Cut</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/match-motion" onclick="gtag('event', 'Match motion - Tech Menu')">Match motion</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/match-split" onclick="gtag('event', 'Match Split - Tech Menu')">Match Split</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/maximalism" onclick="gtag('event', 'Maximalism - Tech Menu')">Maximalism</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/mixed-media" onclick="gtag('event', 'Mixed Media - Tech Menu')">Mixed Media</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/morphing" onclick="gtag('event', 'Morphing - Tech Menu')">Morphing</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/motion-blur" onclick="gtag('event', 'Motion Blur - Tech Menu')">Motion Blur</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/night-vision" onclick="gtag('event', 'Night Vision - Tech Menu')">Night Vision</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/object-portal" onclick="gtag('event', 'Object Portal - Tech Menu')">Object Portal</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/as-object" onclick="gtag('event', 'Object POV - Tech Menu')">Object POV</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/omnidirectional" onclick="gtag('event', 'Omnidirectional - Tech Menu')">Omnidirectional</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/overhead" onclick="gtag('event', 'Overhead - Tech Menu')">Overhead</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/over-the-shoulder" onclick="gtag('event', 'Over the Shoulder - Tech Menu')">Over the Shoulder</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/pan" onclick="gtag('event', 'Pan - Tech Menu')">Pan</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/parallax" onclick="gtag('event', 'Parallax - Tech Menu')">Parallax</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/pass-through" onclick="gtag('event', 'Pass Through - Tech Menu')">Pass Through</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/pedestal" onclick="gtag('event', 'Pedestal - Tech Menu')">Pedestal</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/photogrammetry" onclick="gtag('event', 'Photogrammetry - Tech Menu')">Photogrammetry</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/photography" onclick="gtag('event', 'Photography - Tech Menu')">Photography</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/pixel-art" onclick="gtag('event', 'Pixel Art - Tech Menu')">Pixel Art</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/probe-lens" onclick="gtag('event', 'Probe - Tech Menu')">Probe</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/product" onclick="gtag('event', 'Product - Tech Menu')">Product</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/profile-shot" onclick="gtag('event', 'Profile - Tech Menu')">Profile</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/projections" onclick="gtag('event', 'Projections - Tech Menu')">Projections</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/quick-cuts" onclick="gtag('event', 'Quick Cuts - Tech Menu')">Quick Cuts</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/aspect-ratio-switch" onclick="gtag('event', 'Ratio Switch - Tech Menu')">Ratio Switch</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/reflections" onclick="gtag('event', 'Reflections - Tech Menu')">Reflections</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/scale-shift" onclick="gtag('event', 'Scale Shift - Tech Menu')">Scale Shift</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/screen-in-screen" onclick="gtag('event', 'Screen in Screen - Tech Menu')">Screen in Screen</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/set-transition" onclick="gtag('event', 'Set Transition - Tech Menu')">Set Transition</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/shadow-box" onclick="gtag('event', 'Shadow Box - Tech Menu')">Shadow Box</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/focal-focus" onclick="gtag('event', 'Shallow Focus - Tech Menu')">Shallow Focus</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/silhouette" onclick="gtag('event', 'Silhouette - Tech Menu')">Silhouette</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/slit-scan" onclick="gtag('event', 'Slit-scan - Tech Menu')">Slit-scan</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/slow-motion" onclick="gtag('event', 'Slow Motion - Tech Menu')">Slow Motion</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/snorricam" onclick="gtag('event', 'Snorricam - Tech Menu')">Snorricam</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/speed-ramping" onclick="gtag('event', 'Speed Ramp - Tech Menu')">Speed Ramp</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/split-diopter" onclick="gtag('event', 'Split Diopter - Tech Menu')">Split Diopter</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/split-screen" onclick="gtag('event', 'Split Screen - Tech Menu')">Split Screen</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/spotlight" onclick="gtag('event', 'Spotlight - Tech Menu')">Spotlight</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/step-printing" onclick="gtag('event', 'Step-print - Tech Menu')">Step-print</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/stop-motion" onclick="gtag('event', 'Stop Motion - Tech Menu')">Stop Motion</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/stutter" onclick="gtag('event', 'Stutter - Tech Menu')">Stutter</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/stylistic-suck" onclick="gtag('event', 'Stylistic Suck - Tech Menu')">Stylistic Suck</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/tableau-shots" onclick="gtag('event', 'Tableau - Tech Menu')">Tableau</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/thermal" onclick="gtag('event', 'Thermal - Tech Menu')">Thermal</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/tilt" onclick="gtag('event', 'Tilt - Tech Menu')">Tilt</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/tilt-shift" onclick="gtag('event', 'Tilt Shift - Tech Menu')">Tilt Shift</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/tracking" onclick="gtag('event', 'Tracking - Tech Menu')">Tracking</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/transformation" onclick="gtag('event', 'Transformation - Tech Menu')">Transformation</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/transition" onclick="gtag('event', 'Transitions - Tech Menu')">Transitions</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/trucking" onclick="gtag('event', 'Trucking - Tech Menu')">Trucking</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/two-shot" onclick="gtag('event', 'Two Shot - Tech Menu')">Two Shot</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/typography" onclick="gtag('event', 'Typography - Tech Menu')">Typography</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/ultra-wide-zero-d" onclick="gtag('event', 'Ultra Wide - Tech Menu')">Ultra Wide</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/underwater" onclick="gtag('event', 'Underwater - Tech Menu')">Underwater</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/video-game" onclick="gtag('event', 'Video Game - Tech Menu')">Video Game</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/video-portraits" onclick="gtag('event', 'Video Portraits - Tech Menu')">Video Portraits</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/vignette" onclick="gtag('event', 'Vignette - Tech Menu')">Vignette</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/vhs" onclick="gtag('event', 'Vintage - Tech Menu')">Vintage</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/void" onclick="gtag('event', 'Void - Tech Menu')">Void</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/voyeur" onclick="gtag('event', 'Voyeur - Tech Menu')">Voyeur</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/wandering" onclick="gtag('event', 'Wandering - Tech Menu')">Wandering</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/wierdcore" onclick="gtag('event', 'Weirdcore - Tech Menu')">Weirdcore</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/whip-pan" onclick="gtag('event', 'Whip Pan - Tech Menu')">Whip Pan</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/wide-shot" onclick="gtag('event', 'Wide shot - Tech Menu')">Wide shot</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/wigglegram" onclick="gtag('event', 'Wigglegram - Tech Menu')">Wigglegram</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/worms-eye" onclick="gtag('event', 'Worms-Eye - Tech Menu')">Worms-Eye</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/x-ray" onclick="gtag('event', 'X-Ray - Tech Menu')">X-Ray</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/zoetrope" onclick="gtag('event', 'Zoetrope - Tech Menu')">Zoetrope</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/zoom-in" onclick="gtag('event', 'Zoom - Tech Menu')">Zoom</a></li>
+              
+            
+          </ul>
+        </div>
+        <div class="about-cont">
+          <div class="page-head-wrap">
+            <h1 class="page-head-txt">
+              About
+            </h1>
+          </div>
+          <div class="about-part">
+            <p>
+              EYECANDY is a labor of love for the people.<br/>
+              It’s something to enjoy and learn from.<br/>
+              It’s not something you should gatekeep—<br/>
+              It was made to blow the gates open.<br/>
+              <br/>
+              It’s forever WIP.<br/>
+              It’s never 100% accurate.<br/>
+              It’s a little messy.<br/>
+              <br/>
+              Created by Jacobi<br/>
+              Curated by you
+            </p>
+          </div>
+          <div class="faq-part">
+            <div class="faq-wrap menu-faq">
+              <div class="accordion">
+                <div class="accordion-heading">
+                  <h3>About Eyecandy:</h3>
+                  <div class="plus-sign"></div>
+                </div>
+                <div class="accordion-content">
+                  <div class="content">
+                    <p>Eyecandy is a filmmaking platform that allows creators to exhibit their work, exchange ideas, and find inspiration.<br/><br/>
+                      Eyecandy offers a range of resources for filmmakers, from practical tutorials to inspirational content, helping both amateur and professional filmmakers enhance their craft.</p>
+                  </div>
+                </div>
+              </div>
+          
+              <div class="accordion">
+                <div class="accordion-heading">
+                  <h3>How do I use Eyecandy?</h3>
+                  <div class="plus-sign"></div>
+                </div>
+                <div class="accordion-content">
+                  <div class="content">
+                    <p>From the main page, you'll see an overview of nearly every visual technique on our site.<br/><br/>
+                      You can select something from the navigation or scroll down and select an image. Either will take you to the associated technique page. <br/><br/>
+                      You can create an account to save creators and content.<br/><br/>
+                      To download GIFs, simply select the 'download' arrow on the right of the image.
+                      </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion">
+                <div class="accordion-heading">
+                  <h3>Why is this a thing?</h3>
+                  <div class="plus-sign"></div>
+                </div>
+                <div class="accordion-content">
+                  <div class="content">
+                    <p>Creativity can be highly competitive, with top creatives often gatekeeping to maintain their edge. Fortunately, there are loads of other generous creatives who are eager to share their visual references and libraries.<br/><br/>
+                      Thus, Eyecandy was born.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion">
+                <div class="accordion-heading">
+                  <h3>How can I be Featured?</h3>
+                  <div class="plus-sign"></div>
+                </div>
+                <div class="accordion-content">
+                  <div class="content">
+                    <p>Eyecandy showcases the best creativity with ‘Features’.<br/>
+                      You can submit your work to be featured by emailing <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="533932303c313a13362a3630323d3d3d372a7d303c3e">[email&#160;protected]</a>.<br/><br/>
+                      It’s free.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion">
+                <div class="accordion-heading">
+                  <h3>Are you filthy rich from this?</h3>
+                  <div class="plus-sign"></div>
+                </div>
+                <div class="accordion-content">
+                  <div class="content">
+                    <p>Nope! In fact I’m losing $33 a month on this website so it’s turned out to be a pretty shitty investment. But it’s not about making money. Never has been and never will be. It’s about not gatekeeping and giving creatives a better way to source creativity and inspiration for their ideas. Also not charging for this website means I care less about typoos.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion">
+                <div class="accordion-heading">
+                  <h3>Category Naming</h3>
+                  <div class="plus-sign"></div>
+                </div>
+                <div class="accordion-content">
+                  <div class="content">
+                    <p>Part of the struggle of film-making is people not knowing what things are called. So consider categories like “dream state” or “Game Glitch” Jacobi-isms. They’re what I’ve always used to find that type of shot, and chances are it’d be what you’d use as well. But don’t start writing essays about ‘Dream State’ technique.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion">
+                <div class="accordion-heading">
+                  <h3>More Eyecandy?</h3>
+                  <div class="plus-sign"></div>
+                </div>
+                <div class="accordion-content">
+                  <div class="content">
+                    <p>This website is our home and hosts an ever-growing collection of visual techniques, but we have other channels with different emphases. 
+                      <br/><br/>
+                      <strong>Instagram:</strong> Showing the best of the best
+                      <br/><br/>
+                      <strong>Discord:</strong> Our town-hall. Where the community can come together to ask questions, submit work, and help educate each other.</p>
+                  </div>
+                </div>
+              </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <article class="categories-header">
+    <div class="wrapper">
+      <ul>
+        
+              
+                <li class="nav-animate-in"><a href="/technique/aerial" onclick="gtag('event', 'Aerial - Tech Menu')">Aerial</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/trip" onclick="gtag('event', 'Altered state - Tech Menu')">Altered state</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/traditional" onclick="gtag('event', 'Animation - Tech Menu')">Animation</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/anthropomorphism" onclick="gtag('event', 'Anthropo - Tech Menu')">Anthropo</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/arc-movement" onclick="gtag('event', 'Arc - Tech Menu')">Arc</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/architexture" onclick="gtag('event', 'Architexture - Tech Menu')">Architexture</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/bolt-cam" onclick="gtag('event', 'Bolt Cam - Tech Menu')">Bolt Cam</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/boomerang" onclick="gtag('event', 'Boomerang - Tech Menu')">Boomerang</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/breakdown" onclick="gtag('event', 'BTS - Tech Menu')">BTS</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/bullet-time" onclick="gtag('event', 'Bullet Time - Tech Menu')">Bullet Time</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/camera-roll" onclick="gtag('event', 'Camera Roll - Tech Menu')">Camera Roll</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/central-framing" onclick="gtag('event', 'Central Framing - Tech Menu')">Central Framing</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/choreo" onclick="gtag('event', 'Choreo - Tech Menu')">Choreo</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/cinemagraph" onclick="gtag('event', 'Cinemagraph - Tech Menu')">Cinemagraph</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/close-up" onclick="gtag('event', 'Close-Up - Tech Menu')">Close-Up</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/collage" onclick="gtag('event', 'Collage - Tech Menu')">Collage</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/color-shift" onclick="gtag('event', 'Color Shift - Tech Menu')">Color Shift</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/conveyor" onclick="gtag('event', 'Conveyor - Tech Menu')">Conveyor</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/crash-transition" onclick="gtag('event', 'Crash cut - Tech Menu')">Crash cut</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/cut-ins" onclick="gtag('event', 'Cut-ins - Tech Menu')">Cut-ins</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/datamosh" onclick="gtag('event', 'Datamosh - Tech Menu')">Datamosh</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/model" onclick="gtag('event', 'Diorama - Tech Menu')">Diorama</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/distortions" onclick="gtag('event', 'Distortions - Tech Menu')">Distortions</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/dolly-shot" onclick="gtag('event', 'Dolly - Tech Menu')">Dolly</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/dolly-zoom" onclick="gtag('event', 'Dolly Zoom - Tech Menu')">Dolly Zoom</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/double-dolly" onclick="gtag('event', 'Double Dolly - Tech Menu')">Double Dolly</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/double-exposure" onclick="gtag('event', 'Double Exposure - Tech Menu')">Double Exposure</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/dreamcore" onclick="gtag('event', 'Dreamcore - Tech Menu')">Dreamcore</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/duplication" onclick="gtag('event', 'Duplication - Tech Menu')">Duplication</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/dutch-angle" onclick="gtag('event', 'Dutch Angle - Tech Menu')">Dutch Angle</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/dystopian" onclick="gtag('event', 'Dystopian - Tech Menu')">Dystopian</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/echo-printing" onclick="gtag('event', 'Echo print - Tech Menu')">Echo print</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/epiphany-shot" onclick="gtag('event', 'Epiphany - Tech Menu')">Epiphany</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/falling" onclick="gtag('event', 'Falling - Tech Menu')">Falling</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/undercranking" onclick="gtag('event', 'Fast Motion - Tech Menu')">Fast Motion</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/glitch" onclick="gtag('event', 'Feedback - Tech Menu')">Feedback</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/first-person-pov" onclick="gtag('event', 'First-Person - Tech Menu')">First-Person</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/fisheye" onclick="gtag('event', 'Fisheye - Tech Menu')">Fisheye</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/fixed-camera" onclick="gtag('event', 'Fixed Cam - Tech Menu')">Fixed Cam</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/flash-cut" onclick="gtag('event', 'Flash Cut - Tech Menu')">Flash Cut</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/digital-overlay" onclick="gtag('event', 'Floating UI - Tech Menu')">Floating UI</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/focal-shift" onclick="gtag('event', 'Focal shift - Tech Menu')">Focal shift</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/fourth-wall" onclick="gtag('event', 'Fourth Wall - Tech Menu')">Fourth Wall</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/fpv-drone" onclick="gtag('event', 'FPV Drone - Tech Menu')">FPV Drone</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/freeze-frame" onclick="gtag('event', 'Freeze Frame - Tech Menu')">Freeze Frame</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/generative" onclick="gtag('event', 'Generative - Tech Menu')">Generative</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/digital-gesture" onclick="gtag('event', 'Gesture - Tech Menu')">Gesture</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/ground-shot" onclick="gtag('event', 'Ground Level - Tech Menu')">Ground Level</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/halation" onclick="gtag('event', 'Halation - Tech Menu')">Halation</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/shaky-cam" onclick="gtag('event', 'Handheld - Tech Menu')">Handheld</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/hard-light" onclick="gtag('event', 'Hard Light - Tech Menu')">Hard Light</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/haze" onclick="gtag('event', 'Haze - Tech Menu')">Haze</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/high-angle" onclick="gtag('event', 'High Angle - Tech Menu')">High Angle</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/infinite" onclick="gtag('event', 'Infinite Loop - Tech Menu')">Infinite Loop</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/interview" onclick="gtag('event', 'Interview - Tech Menu')">Interview</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/jump-cut" onclick="gtag('event', 'Jump cut - Tech Menu')">Jump cut</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/kaleidoscope" onclick="gtag('event', 'Kaleidoscope - Tech Menu')">Kaleidoscope</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/lazy-susan" onclick="gtag('event', 'Lazy Susan - Tech Menu')">Lazy Susan</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/floating" onclick="gtag('event', 'Levitation - Tech Menu')">Levitation</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/light-flash" onclick="gtag('event', 'Light Flash - Tech Menu')">Light Flash</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/locked-on" onclick="gtag('event', 'Locked-On - Tech Menu')">Locked-On</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/low-angle" onclick="gtag('event', 'Low Angle - Tech Menu')">Low Angle</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/surrealism" onclick="gtag('event', 'Magical realism - Tech Menu')">Magical realism</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/magnification" onclick="gtag('event', 'Magnification - Tech Menu')">Magnification</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/masking" onclick="gtag('event', 'Masking - Tech Menu')">Masking</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/match-cut" onclick="gtag('event', 'Match Cut - Tech Menu')">Match Cut</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/match-motion" onclick="gtag('event', 'Match motion - Tech Menu')">Match motion</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/match-split" onclick="gtag('event', 'Match Split - Tech Menu')">Match Split</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/maximalism" onclick="gtag('event', 'Maximalism - Tech Menu')">Maximalism</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/mixed-media" onclick="gtag('event', 'Mixed Media - Tech Menu')">Mixed Media</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/morphing" onclick="gtag('event', 'Morphing - Tech Menu')">Morphing</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/motion-blur" onclick="gtag('event', 'Motion Blur - Tech Menu')">Motion Blur</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/night-vision" onclick="gtag('event', 'Night Vision - Tech Menu')">Night Vision</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/object-portal" onclick="gtag('event', 'Object Portal - Tech Menu')">Object Portal</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/as-object" onclick="gtag('event', 'Object POV - Tech Menu')">Object POV</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/omnidirectional" onclick="gtag('event', 'Omnidirectional - Tech Menu')">Omnidirectional</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/overhead" onclick="gtag('event', 'Overhead - Tech Menu')">Overhead</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/over-the-shoulder" onclick="gtag('event', 'Over the Shoulder - Tech Menu')">Over the Shoulder</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/pan" onclick="gtag('event', 'Pan - Tech Menu')">Pan</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/parallax" onclick="gtag('event', 'Parallax - Tech Menu')">Parallax</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/pass-through" onclick="gtag('event', 'Pass Through - Tech Menu')">Pass Through</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/pedestal" onclick="gtag('event', 'Pedestal - Tech Menu')">Pedestal</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/photogrammetry" onclick="gtag('event', 'Photogrammetry - Tech Menu')">Photogrammetry</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/photography" onclick="gtag('event', 'Photography - Tech Menu')">Photography</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/pixel-art" onclick="gtag('event', 'Pixel Art - Tech Menu')">Pixel Art</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/probe-lens" onclick="gtag('event', 'Probe - Tech Menu')">Probe</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/product" onclick="gtag('event', 'Product - Tech Menu')">Product</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/profile-shot" onclick="gtag('event', 'Profile - Tech Menu')">Profile</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/projections" onclick="gtag('event', 'Projections - Tech Menu')">Projections</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/quick-cuts" onclick="gtag('event', 'Quick Cuts - Tech Menu')">Quick Cuts</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/aspect-ratio-switch" onclick="gtag('event', 'Ratio Switch - Tech Menu')">Ratio Switch</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/reflections" onclick="gtag('event', 'Reflections - Tech Menu')">Reflections</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/scale-shift" onclick="gtag('event', 'Scale Shift - Tech Menu')">Scale Shift</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/screen-in-screen" onclick="gtag('event', 'Screen in Screen - Tech Menu')">Screen in Screen</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/set-transition" onclick="gtag('event', 'Set Transition - Tech Menu')">Set Transition</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/shadow-box" onclick="gtag('event', 'Shadow Box - Tech Menu')">Shadow Box</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/focal-focus" onclick="gtag('event', 'Shallow Focus - Tech Menu')">Shallow Focus</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/silhouette" onclick="gtag('event', 'Silhouette - Tech Menu')">Silhouette</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/slit-scan" onclick="gtag('event', 'Slit-scan - Tech Menu')">Slit-scan</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/slow-motion" onclick="gtag('event', 'Slow Motion - Tech Menu')">Slow Motion</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/snorricam" onclick="gtag('event', 'Snorricam - Tech Menu')">Snorricam</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/speed-ramping" onclick="gtag('event', 'Speed Ramp - Tech Menu')">Speed Ramp</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/split-diopter" onclick="gtag('event', 'Split Diopter - Tech Menu')">Split Diopter</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/split-screen" onclick="gtag('event', 'Split Screen - Tech Menu')">Split Screen</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/spotlight" onclick="gtag('event', 'Spotlight - Tech Menu')">Spotlight</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/step-printing" onclick="gtag('event', 'Step-print - Tech Menu')">Step-print</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/stop-motion" onclick="gtag('event', 'Stop Motion - Tech Menu')">Stop Motion</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/stutter" onclick="gtag('event', 'Stutter - Tech Menu')">Stutter</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/stylistic-suck" onclick="gtag('event', 'Stylistic Suck - Tech Menu')">Stylistic Suck</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/tableau-shots" onclick="gtag('event', 'Tableau - Tech Menu')">Tableau</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/thermal" onclick="gtag('event', 'Thermal - Tech Menu')">Thermal</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/tilt" onclick="gtag('event', 'Tilt - Tech Menu')">Tilt</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/tilt-shift" onclick="gtag('event', 'Tilt Shift - Tech Menu')">Tilt Shift</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/tracking" onclick="gtag('event', 'Tracking - Tech Menu')">Tracking</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/transformation" onclick="gtag('event', 'Transformation - Tech Menu')">Transformation</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/transition" onclick="gtag('event', 'Transitions - Tech Menu')">Transitions</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/trucking" onclick="gtag('event', 'Trucking - Tech Menu')">Trucking</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/two-shot" onclick="gtag('event', 'Two Shot - Tech Menu')">Two Shot</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/typography" onclick="gtag('event', 'Typography - Tech Menu')">Typography</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/ultra-wide-zero-d" onclick="gtag('event', 'Ultra Wide - Tech Menu')">Ultra Wide</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/underwater" onclick="gtag('event', 'Underwater - Tech Menu')">Underwater</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/video-game" onclick="gtag('event', 'Video Game - Tech Menu')">Video Game</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/video-portraits" onclick="gtag('event', 'Video Portraits - Tech Menu')">Video Portraits</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/vignette" onclick="gtag('event', 'Vignette - Tech Menu')">Vignette</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/vhs" onclick="gtag('event', 'Vintage - Tech Menu')">Vintage</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/void" onclick="gtag('event', 'Void - Tech Menu')">Void</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/voyeur" onclick="gtag('event', 'Voyeur - Tech Menu')">Voyeur</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/wandering" onclick="gtag('event', 'Wandering - Tech Menu')">Wandering</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/wierdcore" onclick="gtag('event', 'Weirdcore - Tech Menu')">Weirdcore</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/whip-pan" onclick="gtag('event', 'Whip Pan - Tech Menu')">Whip Pan</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/wide-shot" onclick="gtag('event', 'Wide shot - Tech Menu')">Wide shot</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/wigglegram" onclick="gtag('event', 'Wigglegram - Tech Menu')">Wigglegram</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/worms-eye" onclick="gtag('event', 'Worms-Eye - Tech Menu')">Worms-Eye</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/x-ray" onclick="gtag('event', 'X-Ray - Tech Menu')">X-Ray</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/zoetrope" onclick="gtag('event', 'Zoetrope - Tech Menu')">Zoetrope</a></li>
+              
+                <li class="nav-animate-in"><a href="/technique/zoom-in" onclick="gtag('event', 'Zoom - Tech Menu')">Zoom</a></li>
+              
+            
+      </ul>
+    </div>
+  </article>
+
+</header>
+
+ 
+
+  
+
+<div class="upload-wrap tealCol">
+    <div class="form-wrap-outer">
+      <div class="form-section form-notfound">
+        <div class="login-signup-button">
+          <div class="head"><img src="https://asset.eyecannndy.com/static/img/notfound-head.svg" alt=""></div>
+          <div class="sub"><img src="https://asset.eyecannndy.com/static/img/notfound-sub.svg" alt=""></div>
+        </div>
+      </div>
+    </div>
+</div>
+
+
+  <footer>
+  <div class="inner">
+      <div class="social">
+          <ul>
+              <li> <a href="https://www.instagram.com/eyecannndy/" target="_blank"> <svg
+                          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30">
+                          <path
+                              d="m14.87,0C1.08,0,0,1.08,0,14.87v.27c0,13.79,1.08,14.87,14.87,14.87h.27c13.79,0,14.87-1.08,14.87-14.87v-.13C30,1.09,28.91,0,15,0h-.13Zm-2.87,3h6c8.35,0,9,.65,9,9v6c0,8.35-.65,9-9,9h-6c-8.35,0-9-.65-9-9v-6C3,3.65,3.65,3,12,3Zm10.5,3c-.83,0-1.5.68-1.5,1.5s.68,1.5,1.5,1.5,1.5-.68,1.5-1.5-.68-1.5-1.5-1.5Zm-7.51,1.5c-4.14,0-7.49,3.38-7.48,7.52,0,4.14,3.38,7.49,7.52,7.48,4.14,0,7.49-3.38,7.48-7.52s-3.38-7.49-7.52-7.48Zm0,3c2.48,0,4.5,2,4.51,4.49,0,2.48-2,4.5-4.49,4.51s-4.5-2-4.51-4.49c0-2.48,2-4.5,4.49-4.51Z"
+                              fill="#ffffff"></path>
+                      </svg> </a> </li>
+            
+                <li>
+                    <a href="https://discord.com/invite/WRyrPkWEzT" target="_blank">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path d="M524.5 69.8a1.5 1.5 0 0 0 -.8-.7A485.1 485.1 0 0 0 404.1 32a1.8 1.8 0 0 0 -1.9 .9 337.5 337.5 0 0 0 -14.9 30.6 447.8 447.8 0 0 0 -134.4 0 309.5 309.5 0 0 0 -15.1-30.6 1.9 1.9 0 0 0 -1.9-.9A483.7 483.7 0 0 0 116.1 69.1a1.7 1.7 0 0 0 -.8 .7C39.1 183.7 18.2 294.7 28.4 404.4a2 2 0 0 0 .8 1.4A487.7 487.7 0 0 0 176 479.9a1.9 1.9 0 0 0 2.1-.7A348.2 348.2 0 0 0 208.1 430.4a1.9 1.9 0 0 0 -1-2.6 321.2 321.2 0 0 1 -45.9-21.9 1.9 1.9 0 0 1 -.2-3.1c3.1-2.3 6.2-4.7 9.1-7.1a1.8 1.8 0 0 1 1.9-.3c96.2 43.9 200.4 43.9 295.5 0a1.8 1.8 0 0 1 1.9 .2c2.9 2.4 6 4.9 9.1 7.2a1.9 1.9 0 0 1 -.2 3.1 301.4 301.4 0 0 1 -45.9 21.8 1.9 1.9 0 0 0 -1 2.6 391.1 391.1 0 0 0 30 48.8 1.9 1.9 0 0 0 2.1 .7A486 486 0 0 0 610.7 405.7a1.9 1.9 0 0 0 .8-1.4C623.7 277.6 590.9 167.5 524.5 69.8zM222.5 337.6c-29 0-52.8-26.6-52.8-59.2S193.1 219.1 222.5 219.1c29.7 0 53.3 26.8 52.8 59.2C275.3 311 251.9 337.6 222.5 337.6zm195.4 0c-29 0-52.8-26.6-52.8-59.2S388.4 219.1 417.9 219.1c29.7 0 53.3 26.8 52.8 59.2C470.7 311 447.5 337.6 417.9 337.6z" fill="#ffffff" /></svg>
+                    </a>
+                </li>
+              
+          </ul>
+      </div>
+      <div class="subtext"> a visual technique library for<br>visual technique lovers </div>
+      <nav>
+          <ul>
+              
+              
+              <li> <a href="/cdn-cgi/l/email-protection#85efe4e6eae7ecc5e0fce0e6e4ebebebe1fcabe6eae8"> SUBMIT </a> </li>
+              <li> <a href="/terms-of-use/"> TERMS </a> </li>
+              <li> <a href="https://drive.google.com/drive/folders/1eows0m2VQ-vczS9GoX2ydpToonn43huJ?usp=drive_link" target="_blank"> BADGE </a> </li>
+              <li> <a href="/resources/"> RESOURCES </a> </li>
+              <li> <a href="/leaderboard/"> Leaderboard </a> </li>
+          </ul>
+      </nav>
+      <div class="subtext"> Created by <a href="https://www.jacobi.work/" target="_blank">Jacobi.</a> © <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>document.write(new Date().getFullYear())</script> </div>
+  </div>
+</footer>
+<div class="marquee--p">
+  <div class="marquee">
+      <div class="marquee__inner">LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;</div>
+      <div class="marquee__inner">LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;LEARN.&nbsp;&nbsp;&nbsp;&nbsp;DON'T
+          GATEKEEP.&nbsp;&nbsp;&nbsp;&nbsp;ENJOY.&nbsp;&nbsp;&nbsp;&nbsp;</div>
+  </div>
+</div>
+  
+
+  <script src="https://asset.eyecannndy.com/static/js/js.00a46daa.js"></script>
+  <script src="https://asset.eyecannndy.com/static/js/vendor/htmx-1.9.4.min.js" defer></script>
+  <script src="https://asset.eyecannndy.com/static/js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="https://asset.eyecannndy.com/static/js/vendor/infinite-scroll.pkgd.min.js"></script>
+
+   
+
+  <script src="https://asset.eyecannndy.com/static/js/custom.js"></script>
+  <script src="https://asset.eyecannndy.com/static/js/vendor/filesize.min.js"></script>
+  <script src="https://asset.eyecannndy.com/static/js/vendor/jquery.validate.min.js"></script>
+  <script src="https://asset.eyecannndy.com/static/js/vendor/additional-methods.min.js"></script>
+  <script src="https://asset.eyecannndy.com/static/js/form-validation.js"></script>
+
+    
+
+
+
+  
+
+</body>
+</html>
+
+
