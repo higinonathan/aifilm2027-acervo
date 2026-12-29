@@ -6,6 +6,7 @@
   let searchQuery = '';
   let activeMediaTab = 'videos';
   let videoObserver = null;
+  let modalOpen = false;
 
   const esc = (s) =>
     String(s ?? '')
@@ -29,25 +30,62 @@
     }).catch(() => {});
   }
 
+  function pauseAllVideos(except = null) {
+    document.querySelectorAll('video').forEach((v) => {
+      if (v !== except) v.pause();
+    });
+  }
+
+  function resumeVisiblePreviews() {
+    if (modalOpen) return;
+    document.querySelectorAll('video[data-auto="1"]').forEach((v) => {
+      const r = v.getBoundingClientRect();
+      const inView = r.bottom > -120 && r.top < window.innerHeight + 120;
+      if (inView) {
+        if (!v.getAttribute('src') && v.dataset.src) v.setAttribute('src', v.dataset.src);
+        v.muted = true;
+        v.play().catch(() => {});
+      }
+    });
+  }
+
+  // Only one unmuted/controlled video plays at a time
+  document.addEventListener(
+    'play',
+    (e) => {
+      const target = e.target;
+      if (!(target instanceof HTMLVideoElement)) return;
+      if (target.dataset.auto !== '1') {
+        pauseAllVideos(target);
+      }
+    },
+    true
+  );
+
   // Smooth lazy autoplay for all inline <video data-auto="1"> elements
   function setupVideoObserver() {
     if (videoObserver) videoObserver.disconnect();
     const videos = document.querySelectorAll('video[data-auto="1"]');
     if (!('IntersectionObserver' in window)) {
-      videos.forEach((v) => {
-        if (!v.src && v.dataset.src) v.src = v.dataset.src;
-        v.play().catch(() => {});
-      });
+      if (!modalOpen) {
+        videos.forEach((v) => {
+          if (!v.src && v.dataset.src) v.src = v.dataset.src;
+          v.muted = true;
+          v.play().catch(() => {});
+        });
+      }
       return;
     }
     videoObserver = new IntersectionObserver(
       (entries) => {
+        if (modalOpen) return;
         entries.forEach((entry) => {
           const v = entry.target;
           if (entry.isIntersecting) {
             if (!v.getAttribute('src') && v.dataset.src) {
               v.setAttribute('src', v.dataset.src);
             }
+            v.muted = true;
             v.play().catch(() => {});
           } else {
             v.pause();
@@ -418,11 +456,13 @@
   function openLessonModal(index) {
     const l = C.lessons.find((x) => x.index === Number(index));
     if (!l) return;
+    modalOpen = true;
+    pauseAllVideos();
     modalAddr.textContent = `aifilm2027.xyz/#lesson-${l.num} · ${l.model}`;
     const vidSrc = l.webVideo || l.mediaRemote;
     const mediaHtml =
       l.mediaType === 'video'
-        ? `<video controls autoplay playsinline poster="${esc(l.poster || '')}"><source src="${esc(vidSrc)}" type="video/mp4" /></video>`
+        ? `<video id="modal-video" controls autoplay playsinline preload="auto" poster="${esc(l.poster || '')}"><source src="${esc(vidSrc)}" type="video/mp4" /></video>`
         : `<img src="${esc(l.poster)}" alt="${esc(l.title)}" />`;
 
     const stepsHtml = l.steps.length
@@ -478,12 +518,25 @@
 
     backdrop.hidden = false;
     document.body.style.overflow = 'hidden';
+    const mv = document.getElementById('modal-video');
+    if (mv) {
+      mv.play().catch(() => {});
+    }
   }
 
   function closeModal() {
+    const mv = document.getElementById('modal-video');
+    if (mv) {
+      mv.pause();
+      mv.querySelectorAll('source').forEach((s) => s.removeAttribute('src'));
+      mv.removeAttribute('src');
+      mv.load();
+    }
+    modalOpen = false;
     backdrop.hidden = true;
     document.body.style.overflow = '';
     modalBody.innerHTML = '';
+    resumeVisiblePreviews();
   }
 
   document.getElementById('modal-close').addEventListener('click', closeModal);
@@ -545,4 +598,10 @@
   renderRepos();
   renderGallery();
   setupVideoObserver();
+
+  // Optional deep link support (#lesson-01 .. #lesson-24)
+  const hashMatch = window.location.hash.match(/^#lesson-(\d+)$/);
+  if (hashMatch) {
+    openLessonModal(Number(hashMatch[1]));
+  }
 })();

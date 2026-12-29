@@ -23,12 +23,12 @@
     },
     {
       "key": "Camera & Light",
-      "label": "Camera e Luz",
+      "label": "Câmera e Luz",
       "count": 4
     },
     {
       "key": "Consistency",
-      "label": "Consistencia",
+      "label": "Consistência",
       "count": 4
     },
     {
@@ -38,17 +38,17 @@
     },
     {
       "key": "Animation & Style",
-      "label": "Animacao e Estilo",
+      "label": "Animação e Estilo",
       "count": 4
     },
     {
       "key": "VFX & Action",
-      "label": "VFX e Acao",
+      "label": "VFX e Ação",
       "count": 4
     },
     {
       "key": "Editing & Directing",
-      "label": "Edicao e Direcao",
+      "label": "Edição e Direção",
       "count": 4
     }
   ],
@@ -111,7 +111,7 @@
       "model": "Gen-4.5",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Camera & Light",
-      "catPt": "Camera e Luz",
+      "catPt": "Câmera e Luz",
       "tag": "25s · Video",
       "summary": "Comece com texto para vídeo puro para sentir como três controles (um movimento de câmera, peso físico e luz nomeada) transformam um resultado genérico de IA em um plano de cinema.",
       "steps": [
@@ -161,7 +161,7 @@
       "model": "Soul 2.0",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Camera & Light",
-      "catPt": "Camera e Luz",
+      "catPt": "Câmera e Luz",
       "tag": "4K · Still",
       "summary": "Uma imagem estática permite resolver a composição antes de pagar pelo movimento. O Soul 2.0 entrega um ponto de partida fotográfico com controles de cor e estilo.",
       "steps": [
@@ -207,7 +207,7 @@
       "model": "Soul 2.0",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Camera & Light",
-      "catPt": "Camera e Luz",
+      "catPt": "Câmera e Luz",
       "tag": "4K · Scale",
       "summary": "Continue no mesmo modelo de imagem. Mudar apenas o enquadramento facilita entender por que um objeto pequeno faz uma cena parecer gigantesca.",
       "steps": [
@@ -253,7 +253,7 @@
       "model": "Gen-4 Image References",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Consistency",
-      "catPt": "Consistencia",
+      "catPt": "Consistência",
       "tag": "5s · Identity",
       "summary": "Use uma referência quando a identidade importa. A referência guia a aparência de uma nova imagem. Um quadro inicial fixa o primeiro frame do vídeo.",
       "steps": [
@@ -305,7 +305,7 @@
       "model": "Gen-4.5",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Consistency",
-      "catPt": "Consistencia",
+      "catPt": "Consistência",
       "tag": "30s · I2V",
       "summary": "Imagem para vídeo começa em um quadro que você já aprovou. Uma folha de personagem ajuda no design, mas pode deixar painéis visíveis no início do vídeo.",
       "steps": [
@@ -357,7 +357,7 @@
       "model": "Gen-4.5",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Consistency",
-      "catPt": "Consistencia",
+      "catPt": "Consistência",
       "tag": "8s · Camera",
       "summary": "Use a mesma imagem inicial duas vezes. Um push-in aproxima a câmera fisicamente. Um zoom apenas muda o enquadramento do mesmo lugar. Observe como o primeiro plano se desloca contra o fundo.",
       "steps": [
@@ -559,7 +559,7 @@
       "model": "Gen-4.5",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "VFX & Action",
-      "catPt": "VFX e Acao",
+      "catPt": "VFX e Ação",
       "tag": "5s · Action",
       "summary": "Gere planos curtos separados para poder corrigir um corte ruim sem ter que renderizar a sequência inteira novamente.",
       "steps": [
@@ -609,7 +609,7 @@
       "model": "Soul 2.0",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Editing & Directing",
-      "catPt": "Edicao e Direcao",
+      "catPt": "Edição e Direção",
       "tag": "24s · Reveal",
       "summary": "Teste a história como imagens estáticas antes de renderizar vídeo. Uma revelação funciona quando o último quadro explica um detalhe visto lá no início.",
       "steps": [
@@ -661,7 +661,7 @@
       "model": "Gen-4.5 and Stitch Videos",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Editing & Directing",
-      "catPt": "Edicao e Direcao",
+      "catPt": "Edição e Direção",
       "tag": "34s · Short Film",
       "summary": "Seu projeto final é um filme vertical de 12 segundos. Use três planos para criar uma pergunta, mostrar uma mudança e revelar o resultado.",
       "steps": [
@@ -713,7 +713,7 @@
       "model": "Muse Video 2.0",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Animation & Style",
-      "catPt": "Animacao e Estilo",
+      "catPt": "Animação e Estilo",
       "tag": "5s · Cutout",
       "summary": "Prompts com trava de material transformam fotos reais em mundos táteis de stop-motion e papel recortado preservando a silhueta do sujeito.",
       "steps": [
@@ -763,7 +763,7 @@
       "model": "Genjutsu Motion Transfer",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "VFX & Action",
-      "catPt": "VFX e Acao",
+      "catPt": "VFX e Ação",
       "tag": "6s · Mocap",
       "summary": "O Motion Transfer trava caminho de câmera, tempo e mecânica corporal de um vídeo real para você focar apenas no design do personagem e na iluminação.",
       "steps": [
@@ -813,7 +813,7 @@
       "model": "MiniMax H3",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Animation & Style",
-      "catPt": "Animacao e Estilo",
+      "catPt": "Animação e Estilo",
       "tag": "5s · 2D Ink",
       "summary": "Ilustrações feitas à mão se desfazem quando você pede grandes giros de câmera. Movimentos sutis de ambiente mantêm os traços finos nítidos.",
       "steps": [
@@ -863,7 +863,7 @@
       "model": "Kling 4.5",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "VFX & Action",
-      "catPt": "VFX e Acao",
+      "catPt": "VFX e Ação",
       "tag": "45s · Duel",
       "summary": "Lutas de espada em alta energia parecem cinema quando cada batida é curta, legível e cortada no momento exato do impacto.",
       "steps": [
@@ -913,7 +913,7 @@
       "model": "Happy Wan Prime",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Editing & Directing",
-      "catPt": "Edicao e Direcao",
+      "catPt": "Edição e Direção",
       "tag": "15s · 9:16",
       "summary": "O surrealismo vertical prende a atenção no primeiro segundo quando ideias impossíveis são fotografadas com realismo tátil e cotidiano.",
       "steps": [
@@ -1013,7 +1013,7 @@
       "model": "Gen-4 Image + Video",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Consistency",
-      "catPt": "Consistencia",
+      "catPt": "Consistência",
       "tag": "8s · Multi-Cast",
       "summary": "Marcar referências separadas de personagens e cenários evita vazamento de identidade quando mais de uma pessoa divide o mesmo quadro.",
       "steps": [
@@ -1063,7 +1063,7 @@
       "model": "Kling 4.5",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Camera & Light",
-      "catPt": "Camera e Luz",
+      "catPt": "Câmera e Luz",
       "tag": "6s · Oblique",
       "summary": "Ancorar a câmera em pontos anatômicos ou arquitetônicos exatos destrava ângulos dramáticos que prompts padrão nunca produzem.",
       "steps": [
@@ -1113,7 +1113,7 @@
       "model": "Kling 4.5",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Animation & Style",
-      "catPt": "Animacao e Estilo",
+      "catPt": "Animação e Estilo",
       "tag": "10s · Pencil 2D",
       "summary": "Filmes orgânicos desenhados a lápis se destacam dos vídeos lisos de IA quando você valoriza papel texturizado, contornos tortos e a leve vibração natural da linha.",
       "steps": [
@@ -1163,7 +1163,7 @@
       "model": "Kling 4.5",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Animation & Style",
-      "catPt": "Animacao e Estilo",
+      "catPt": "Animação e Estilo",
       "tag": "5s · Sakuga",
       "summary": "Impact frames transformam golpes comuns em momentos impressionantes de sakuga ao jogar a imagem para nanquim de alto contraste por 2 a 4 quadros.",
       "steps": [
@@ -1213,7 +1213,7 @@
       "model": "Happy Wan",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "VFX & Action",
-      "catPt": "VFX e Acao",
+      "catPt": "VFX e Ação",
       "tag": "8s · 1940s B&W",
       "summary": "O preto e branco de época de verdade depende de iluminação fiel à década, cenário, suavidade de lente e contraste de prata, nunca de um filtro cinza barato.",
       "steps": [
@@ -1263,7 +1263,7 @@
       "model": "Kling 4.5",
       "url": "https://higgsfield.ai?fpr=daniil-4f01b0",
       "cat": "Editing & Directing",
-      "catPt": "Edicao e Direcao",
+      "catPt": "Edição e Direção",
       "tag": "10s · One-Take",
       "summary": "Planos-sequência contínuos funcionam muito bem quando objetos em primeiro plano passam pela lente para disfarçar transições de cenário com naturalidade.",
       "steps": [
@@ -1522,7 +1522,7 @@
         "name": "vid_hf_20261223_181628_b6ba1816-1564-489b-8a52-ddc5879ebd73_591b13.mp4",
         "title": "Lição 06: Mova a câmera como um diretor",
         "poster": "assets/images/img_hf_20261223_181628_b6ba1816-1564-489b-8a52-ddc5879ebd73_thum_a030b9.webp",
-        "catPt": "Consistencia",
+        "catPt": "Consistência",
         "webVideo": "assets/videos_web/vid_hf_20261223_181628_b6ba1816-1564-489b-8a52-ddc5879ebd73_591b13.mp4"
       },
       {
@@ -1531,7 +1531,7 @@
         "name": "vid_hf_20261227_034101_8e4ef17a-f61c-4133-9030-c373c19f881e_da2610.mp4",
         "title": "Lição 04: Trave o mesmo rosto em todos os planos",
         "poster": "assets/images/img_hf_20261227_034101_8e4ef17a-f61c-4133-9030-c373c19f881e_thum_375a70.webp",
-        "catPt": "Consistencia",
+        "catPt": "Consistência",
         "webVideo": "assets/videos_web/vid_hf_20261227_034101_8e4ef17a-f61c-4133-9030-c373c19f881e_da2610.mp4"
       },
       {
@@ -1540,7 +1540,7 @@
         "name": "vid_hf_20261227_152552_ffb2dcf0-7069-43be-b888-bc296be22976_fdd607.mp4",
         "title": "Lição 13: Transforme uma foto em cenário de papel pop-up",
         "poster": "assets/images/img_hf_20261227_152552_ffb2dcf0-7069-43be-b888-bc296be22976_thum_13416e.webp",
-        "catPt": "Animacao e Estilo",
+        "catPt": "Animação e Estilo",
         "webVideo": "assets/videos_web/vid_hf_20261227_152552_ffb2dcf0-7069-43be-b888-bc296be22976_fdd607.mp4"
       },
       {
@@ -1549,7 +1549,7 @@
         "name": "vid_hf_20261227_155454_d26c06cb-fcd7-42ba-9e61-91915f762896_2a3ab4.mp4",
         "title": "Lição 16: Coreografe um duelo de anime com múltiplos cortes",
         "poster": "assets/images/img_hf_20261227_155454_d26c06cb-fcd7-42ba-9e61-91915f762896_thum_11e749.webp",
-        "catPt": "VFX e Acao",
+        "catPt": "VFX e Ação",
         "webVideo": "assets/videos_web/vid_hf_20261227_155454_d26c06cb-fcd7-42ba-9e61-91915f762896_2a3ab4.mp4"
       },
       {
@@ -1567,7 +1567,7 @@
         "name": "vid_hf_20261225_171633_b246df78-bfde-45c0-b629-6d688eed34b0_eb38f7.mp4",
         "title": "Lição 11: Esconda uma virada no primeiro quadro",
         "poster": "assets/images/img_hf_20261225_171633_b246df78-bfde-45c0-b629-6d688eed34b0_thum_fc35a7.webp",
-        "catPt": "Edicao e Direcao",
+        "catPt": "Edição e Direção",
         "webVideo": "assets/videos_web/vid_hf_20261225_171633_b246df78-bfde-45c0-b629-6d688eed34b0_eb38f7.mp4"
       },
       {
@@ -1594,7 +1594,7 @@
         "name": "vid_hf_20261007_121344_279d59fd-39f0-4c10-84e6-f453ca369e97_62f81d.mp4",
         "title": "Lição 15: Anime mundos densos em nanquim 2D",
         "poster": "assets/images/img_hf_20261007_121344_279d59fd-39f0-4c10-84e6-f453ca369e97_thum_ae6b47.webp",
-        "catPt": "Animacao e Estilo",
+        "catPt": "Animação e Estilo",
         "webVideo": "assets/videos_web/vid_hf_20261007_121344_279d59fd-39f0-4c10-84e6-f453ca369e97_62f81d.mp4"
       },
       {
@@ -1603,7 +1603,7 @@
         "name": "vid_hf_20261227_040307_db7d37e6-9c13-4560-9bfd-99e7d9b2be0c_1c72a8.mp4",
         "title": "Lição 19: Dirija cenas com múltiplos personagens marcados",
         "poster": "assets/images/img_hf_20261227_040307_db7d37e6-9c13-4560-9bfd-99e7d9b2be0c_thum_cd11ac.webp",
-        "catPt": "Consistencia",
+        "catPt": "Consistência",
         "webVideo": "assets/videos_web/vid_hf_20261227_040307_db7d37e6-9c13-4560-9bfd-99e7d9b2be0c_1c72a8.mp4"
       },
       {
@@ -1612,7 +1612,7 @@
         "name": "vid_hf_20261224_014113_c29e8a78-b783-41f7-bd35-05c91dd3c9f8_68e420.mp4",
         "title": "Lição 05: Dê vida a uma única imagem estática",
         "poster": "assets/images/img_hf_20261224_014113_c29e8a78-b783-41f7-bd35-05c91dd3c9f8_thum_22d851.webp",
-        "catPt": "Consistencia",
+        "catPt": "Consistência",
         "webVideo": "assets/videos_web/vid_hf_20261224_014113_c29e8a78-b783-41f7-bd35-05c91dd3c9f8_68e420.mp4"
       },
       {
@@ -1621,7 +1621,7 @@
         "name": "vid_hf_20261224_093451_5f227539-315b-4b83-8b6a-8c32ca7025bf_9c16c4.mp4",
         "title": "Lição 12: Corte e finalize seu primeiro curta",
         "poster": "assets/images/img_hf_20261224_093451_5f227539-315b-4b83-8b6a-8c32ca7025bf_thum_8530a3.webp",
-        "catPt": "Edicao e Direcao",
+        "catPt": "Edição e Direção",
         "webVideo": "assets/videos_web/vid_hf_20261224_093451_5f227539-315b-4b83-8b6a-8c32ca7025bf_9c16c4.mp4"
       },
       {
@@ -1630,7 +1630,7 @@
         "name": "vid_hf_20260927_091240_36d23a55-d359-4f9e-a5f9-3e5455784d9d_41e700.mp4",
         "title": "Lição 14: Transfira coreografia para qualquer personagem",
         "poster": "assets/images/img_hf_20260927_091240_36d23a55-d359-4f9e-a5f9-3e5455784d9d_thum_0791af.webp",
-        "catPt": "VFX e Acao",
+        "catPt": "VFX e Ação",
         "webVideo": "assets/videos_web/vid_hf_20260927_091240_36d23a55-d359-4f9e-a5f9-3e5455784d9d_41e700.mp4"
       },
       {
@@ -1639,7 +1639,7 @@
         "name": "vid_hf_20261227_023704_229c8e2b-f117-493a-a8f3-4f41dd050cca_a_dbc6fc.mp4",
         "title": "Lição 01: Transforme 1 frase em cinema",
         "poster": "assets/images/img_hf_20261227_023704_229c8e2b-f117-493a-a8f3-4f41dd050cca_a_th_aa755e.webp",
-        "catPt": "Camera e Luz",
+        "catPt": "Câmera e Luz",
         "webVideo": "assets/videos_web/vid_hf_20261227_023704_229c8e2b-f117-493a-a8f3-4f41dd050cca_a_dbc6fc.mp4"
       },
       {
@@ -1648,7 +1648,7 @@
         "name": "vid_hf_20261215_031245_497fbba7-3b16-4ec7-ad37-1c12e153aed5_a8b462.mp4",
         "title": "Lição 22: Acione impact frames estilo sakuga",
         "poster": "assets/images/img_hf_20261215_031245_497fbba7-3b16-4ec7-ad37-1c12e153aed5_thum_fd958d.webp",
-        "catPt": "Animacao e Estilo",
+        "catPt": "Animação e Estilo",
         "webVideo": "assets/videos_web/vid_hf_20261215_031245_497fbba7-3b16-4ec7-ad37-1c12e153aed5_a8b462.mp4"
       },
       {
@@ -1666,7 +1666,7 @@
         "name": "vid_hf_20261225_132232_d1e2fc53-a33d-48b7-81dd-fe5aa3ac53bc_c422c1.mp4",
         "title": "Lição 17: Dirija um episódio surrealista em 9:16",
         "poster": "assets/images/img_hf_20261225_132232_d1e2fc53-a33d-48b7-81dd-fe5aa3ac53bc_thum_3a9cc8.webp",
-        "catPt": "Edicao e Direcao",
+        "catPt": "Edição e Direção",
         "webVideo": "assets/videos_web/vid_hf_20261225_132232_d1e2fc53-a33d-48b7-81dd-fe5aa3ac53bc_c422c1.mp4"
       },
       {
@@ -1675,7 +1675,7 @@
         "name": "vid_hf_20261224_205055_22c1e63a-d492-41d3-9df8-4818b3c6bdbf_1bffc6.mp4",
         "title": "Lição 20: Trave ângulos oblíquos extremos de câmera",
         "poster": "assets/images/img_hf_20261224_205055_22c1e63a-d492-41d3-9df8-4818b3c6bdbf_thum_a5c868.webp",
-        "catPt": "Camera e Luz",
+        "catPt": "Câmera e Luz",
         "webVideo": "assets/videos_web/vid_hf_20261224_205055_22c1e63a-d492-41d3-9df8-4818b3c6bdbf_1bffc6.mp4"
       },
       {
@@ -1684,7 +1684,7 @@
         "name": "vid_hf_20261225_214426_b30aca8d-1949-4a73-b4a6-ca7ac1aeb2db_80ce15.mp4",
         "title": "Lição 21: Preserve animação 2D em traço solto de lápis",
         "poster": "assets/images/img_hf_20261225_214426_b30aca8d-1949-4a73-b4a6-ca7ac1aeb2db_thum_06a132.webp",
-        "catPt": "Animacao e Estilo",
+        "catPt": "Animação e Estilo",
         "webVideo": "assets/videos_web/vid_hf_20261225_214426_b30aca8d-1949-4a73-b4a6-ca7ac1aeb2db_80ce15.mp4"
       },
       {
@@ -1693,7 +1693,7 @@
         "name": "vid_hf_20261226_075138_6195ad93-4bae-4cc9-b468-b80388bbb8fe_2e476b.mp4",
         "title": "Lição 23: Recrie filme monocromático dos anos 1940",
         "poster": "assets/images/img_hf_20261226_075138_6195ad93-4bae-4cc9-b468-b80388bbb8fe_thum_e5c0c4.webp",
-        "catPt": "VFX e Acao",
+        "catPt": "VFX e Ação",
         "webVideo": "assets/videos_web/vid_hf_20261226_075138_6195ad93-4bae-4cc9-b468-b80388bbb8fe_2e476b.mp4"
       },
       {
@@ -1702,7 +1702,7 @@
         "name": "vid_hf_20261224_115052_69d12424-2f90-4fcc-88e9-f90bdff307b3_48ebf4.mp4",
         "title": "Lição 24: Construa um plano-sequência contínuo sem cortes",
         "poster": "assets/images/img_hf_20261224_115052_69d12424-2f90-4fcc-88e9-f90bdff307b3_thum_65cab7.webp",
-        "catPt": "Edicao e Direcao",
+        "catPt": "Edição e Direção",
         "webVideo": "assets/videos_web/vid_hf_20261224_115052_69d12424-2f90-4fcc-88e9-f90bdff307b3_48ebf4.mp4"
       },
       {
@@ -1711,7 +1711,7 @@
         "name": "vid_hf_20261227_194428_8e90c417-57b8-4a53-9bac-a13635fe2670_cb5f76.mp4",
         "title": "Lição 10: Dirija ação rápida sem caos",
         "poster": "assets/images/img_hf_20261227_194428_8e90c417-57b8-4a53-9bac-a13635fe2670_thum_cfc353.webp",
-        "catPt": "VFX e Acao",
+        "catPt": "VFX e Ação",
         "webVideo": "assets/videos_web/vid_hf_20261227_194428_8e90c417-57b8-4a53-9bac-a13635fe2670_cb5f76.mp4"
       }
     ],

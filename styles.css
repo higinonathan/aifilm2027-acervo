@@ -763,9 +763,15 @@ code, pre {
 }
 
 .modal-window {
-  width: min(920px, 100%);
-  max-height: 90vh;
+  width: min(940px, 100%);
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
   box-shadow: 0 24px 60px rgba(23, 22, 20, 0.28);
+}
+
+.modal-window .win-bar {
+  flex-shrink: 0;
 }
 
 .modal-close {
@@ -788,11 +794,17 @@ code, pre {
 }
 
 .modal-body {
-  padding: 22px 24px 28px 24px;
+  padding: 20px 24px 28px 24px;
   overflow-y: auto;
+  flex: 1 1 auto;
+  min-height: 0;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
+}
+
+.modal-body > * {
+  flex-shrink: 0;
 }
 
 .modal-title {
@@ -806,19 +818,21 @@ code, pre {
 
 .modal-media {
   width: 100%;
-  border-radius: 8px;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
   overflow: hidden;
-  border: 1px solid var(--border);
-  background: #171614;
+  border: 1px solid var(--border-strong);
+  background: #11100e;
+  box-shadow: 0 6px 20px rgba(23, 22, 20, 0.12);
 }
 
 .modal-media video,
 .modal-media img {
   display: block;
   width: 100%;
-  max-height: 440px;
+  height: 100%;
   object-fit: contain;
-  background: #171614;
+  background: #11100e;
 }
 
 .modal-panel {
