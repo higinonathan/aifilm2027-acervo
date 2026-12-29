@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Filmmaking 2027 · Acervo Editorial</title>
+  <meta name="description" content="Acervo completo de videos, imagens, prompts, 24 licoes, 12 repositorios e sites de referencia de edicao, cinema e SFX extraidos de aifilm2027.xyz." />
+  <link rel="icon" type="image/png" href="assets/site/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="topbar" aria-label="Navegação principal">
+    <div class="container topbar-inner">
+      <a class="brand" href="#topo">AI Filmmaking 2027</a>
+      <div class="nav-links">
+        <a href="#licoes">Lições</a>
+        <a href="#referencias">Sites de Referência</a>
+        <a href="#repositorios">Repositórios</a>
+        <a href="#galeria">Vídeos e Imagens</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="topo" class="container page">
+    <!-- CAPA EDITORIAL (.cover) -->
+    <section class="cover" aria-label="Capa do catalogo">
+      <div class="cover-head">
+        <div>
+          <h1>AI Filmmaking 2027</h1>
+          <p class="cover-sub">Acervo completo de vídeos, imagens, 24 lições com prompts reais, 12 repositórios open source e sites de referência para direção, edição, cinema, foley e SFX.</p>
+        </div>
+        <div class="cover-meta">
+          <span class="cover-count">24 lições · 51 mídias</span>
+          <a class="cover-source" href="https://www.aifilm2027.xyz/#course" target="_blank" rel="noopener noreferrer">Fonte: aifilm2027.xyz</a>
+        </div>
+      </div>
+
+      <div class="cover-collage" id="cover-collage"></div>
+
+      <div class="cover-footer">
+        <div class="chart-panel">
+          <h2>Distribuição do acervo</h2>
+          <div id="cover-bars" class="bar-list"></div>
+        </div>
+        <div class="index-panel">
+          <h2>Índice do catálogo</h2>
+          <ul id="cover-index" class="index-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUSCA RAPIDA -->
+    <section class="toolbar" aria-label="Busca e filtros">
+      <div class="search-wrap">
+        <input id="search-input" type="search" placeholder="Buscar por lição, modelo, prompt, site, repositório ou mídia..." autocomplete="off" />
+      </div>
+      <div id="cat-filters" class="filter-row" role="group" aria-label="Filtrar lições por categoria"></div>
+    </section>
+
+    <!-- SECAO 1: 24 LICOES -->
+    <section id="licoes" class="section">
+      <div class="section-head">
+        <h2>24 Lições e Prompts</h2>
+        <span class="section-count" id="lessons-count">24 itens</span>
+      </div>
+      <div id="lessons-featured"></div>
+      <div id="lessons-grid" class="win-grid"></div>
+    </section>
+
+    <!-- SECAO 2: SITES DE REFERENCIA -->
+    <section id="referencias" class="section">
+      <div class="section-head">
+        <h2>Sites de Referência (Edição, Cinema, SFX e Modelos)</h2>
+        <span class="section-count">12 sites</span>
+      </div>
+      <p class="section-note">Links oficiais listados em aifilm2027.xyz, organizados por etapa de produção. Na parte de áudio, o site fonte concentra suas indicações em foley seco e efeitos sonoros (Freesound e ElevenLabs SFX), sem listar bibliotecas comerciais de música.</p>
+      <div id="refs-groups"></div>
+    </section>
+
+    <!-- SECAO 3: REPOSITORIOS GITHUB -->
+    <section id="repositorios" class="section">
+      <div class="section-head">
+        <h2>Repositórios Open Source</h2>
+        <span class="section-count">12 repos</span>
+      </div>
+      <div id="repos-grid" class="win-grid"></div>
+    </section>
+
+    <!-- SECAO 4: GALERIA DE VIDEOS E IMAGENS -->
+    <section id="galeria" class="section">
+      <div class="section-head">
+        <h2>Galeria de Vídeos e Imagens</h2>
+        <div class="media-tabs" role="tablist" aria-label="Alternar tipo de mídia">
+          <button type="button" class="tab-btn is-active" data-tab="videos" role="tab" aria-selected="true">Vídeos (22)</button>
+          <button type="button" class="tab-btn" data-tab="images" role="tab" aria-selected="false">Imagens (29)</button>
+          <button type="button" class="tab-btn" data-tab="reel" role="tab" aria-selected="false">Hero Reel (6)</button>
+        </div>
+      </div>
+      <p class="section-note">Todas as 29 imagens e posters estão hospedados diretamente neste repositório. Os 22 vídeos originais em alta qualidade (591 MB) estão salvos localmente em <code>assets/videos/</code> e reproduzem aqui via CDN original para manter o carregamento rápido.</p>
+      <div id="gallery-grid" class="win-grid"></div>
+    </section>
+
+    <footer class="site-footer">
+      <div>AI Filmmaking 2027 · Acervo Editorial</div>
+      <div>Dados originais de <a href="https://www.aifilm2027.xyz/#course" target="_blank" rel="noopener noreferrer">aifilm2027.xyz</a> · Criador <a href="https://x.com/unicodef1wn" target="_blank" rel="noopener noreferrer">@unicodef1wn</a></div>
+    </footer>
+  </main>
+
+  <!-- MODAL DE DETALHE DA LICAO -->
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <div class="modal-window win-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="win-bar">
+        <div class="win-dots" aria-hidden="true">
+          <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+        </div>
+        <div class="win-address" id="modal-address">aifilm2027.xyz</div>
+        <button type="button" id="modal-close" class="modal-close" aria-label="Fechar janela">Fechar</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

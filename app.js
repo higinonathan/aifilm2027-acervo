@@ -1,0 +1,500 @@
+(() => {
+  const C = window.CATALOG;
+  if (!C) return;
+
+  let activeCat = 'All';
+  let searchQuery = '';
+  let activeMediaTab = 'videos';
+
+  const esc = (s) =>
+    String(s ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+
+  const norm = (s) =>
+    String(s ?? '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '');
+
+  function copyText(text, btn) {
+    navigator.clipboard.writeText(text).then(() => {
+      if (!btn) return;
+      const prev = btn.textContent;
+      btn.textContent = 'Copiado';
+      setTimeout(() => (btn.textContent = prev), 1400);
+    }).catch(() => {});
+  }
+
+  // 1. COVER COLLAGE (4 featured real visuals)
+  function renderCover() {
+    const collageEl = document.getElementById('cover-collage');
+    const featuredIdx = [0, 1, 2, 10];
+    collageEl.innerHTML = featuredIdx
+      .map((i) => C.lessons[i])
+      .filter(Boolean)
+      .map(
+        (l) => `
+      <div class="mini-win" data-open-lesson="${l.index}">
+        <div class="win-bar">
+          <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+          <div class="win-address">licao-${l.num} · ${esc(l.catPt)}</div>
+          <span class="win-badge">${esc(l.model)}</span>
+        </div>
+        <img src="${esc(l.poster)}" alt="${esc(l.title)}" loading="eager" decoding="async" />
+      </div>`
+      )
+      .join('');
+
+    // Bar chart (category distribution)
+    const barsEl = document.getElementById('cover-bars');
+    const cats = C.categories.filter((c) => c.key !== 'All').sort((a, b) => b.count - a.count);
+    const maxVal = Math.max(...cats.map((c) => c.count), 1);
+    barsEl.innerHTML = cats
+      .map(
+        (c, idx) => `
+      <div class="bar-row">
+        <span class="bar-label">${esc(c.label)}</span>
+        <div class="bar-track">
+          <div class="bar-fill ${idx === 0 ? 'is-top' : ''}" style="width:${(c.count / maxVal) * 100}%"></div>
+        </div>
+        <span class="bar-val">${c.count}</span>
+      </div>`
+      )
+      .join('');
+
+    // Structured index
+    const indexEl = document.getElementById('cover-index');
+    indexEl.innerHTML = [
+      { label: 'Lições com prompts reais', href: '#licoes', count: C.counts.lessons },
+      { label: 'Sites de referência (edição, cinema, SFX)', href: '#referencias', count: C.counts.filmLinks },
+      { label: 'Repositórios open source', href: '#repositorios', count: C.counts.githubRepos },
+      { label: 'Vídeos de referência (MP4)', href: '#galeria', count: C.counts.videos },
+      { label: 'Imagens e posters (WebP/PNG)', href: '#galeria', count: C.counts.images },
+    ]
+      .map(
+        (item) => `
+      <li>
+        <a href="${item.href}">${esc(item.label)}</a>
+        <span class="index-count">${item.count}</span>
+      </li>`
+      )
+      .join('');
+  }
+
+  // 2. CATEGORY FILTERS
+  function renderFilters() {
+    const row = document.getElementById('cat-filters');
+    row.innerHTML = C.categories
+      .map(
+        (c) => `
+      <button type="button" class="filter-btn ${c.key === activeCat ? 'is-active' : ''}" data-cat="${esc(c.key)}">
+        ${esc(c.label)} (${c.count})
+      </button>`
+      )
+      .join('');
+    row.querySelectorAll('.filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.dataset.cat;
+        renderFilters();
+        renderLessons();
+      });
+    });
+  }
+
+  // 3. LESSONS (Featured wide window + 2-col grid)
+  function lessonMatches(l) {
+    if (activeCat !== 'All' && l.cat !== activeCat) return false;
+    if (!searchQuery) return true;
+    const hay = norm(`${l.num} ${l.title} ${l.summary} ${l.platform} ${l.model} ${l.catPt} ${l.tag} ${l.practicePrompt} ${l.fullPrompt}`);
+    return hay.includes(searchQuery);
+  }
+
+  function lessonCardHtml(l, featured = false) {
+    const mediaTag = l.mediaType === 'video' ? 'Vídeo MP4' : 'Imagem 4K';
+    if (featured) {
+      return `
+      <article class="win-card featured is-clickable" data-open-lesson="${l.index}">
+        <div class="win-bar">
+          <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+          <div class="win-address">aifilm2027.xyz/#lesson-${l.num}</div>
+          <span class="win-badge">${esc(l.tag || mediaTag)}</span>
+        </div>
+        <div class="featured-body">
+          <div class="win-shot">
+            <img src="${esc(l.poster)}" alt="${esc(l.title)}" loading="eager" decoding="async" />
+          </div>
+          <div class="win-info">
+            <h3 class="win-title"><span class="win-title-num">${l.num}</span>${esc(l.title)}</h3>
+            <p class="win-desc">${esc(l.summary)}</p>
+            <div class="win-chips">
+              <span class="chip is-accent">${esc(l.catPt)}</span>
+              <span class="chip">${esc(l.model)}</span>
+              <span class="chip">${esc(mediaTag)}</span>
+            </div>
+            <div class="media-actions">
+              <span class="btn-link is-primary">Abrir lição e prompt</span>
+            </div>
+          </div>
+        </div>
+      </article>`;
+    }
+
+    return `
+    <article class="win-card is-clickable" data-open-lesson="${l.index}">
+      <div class="win-bar">
+        <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+        <div class="win-address">licao-${l.num} · ${esc(l.platform)}</div>
+        <span class="win-badge">${esc(l.tag || mediaTag)}</span>
+      </div>
+      <div class="win-shot">
+        <img src="${esc(l.poster)}" alt="${esc(l.title)}" loading="lazy" decoding="async" />
+      </div>
+      <div class="win-info">
+        <h3 class="win-title"><span class="win-title-num">${l.num}</span>${esc(l.title)}</h3>
+        <p class="win-desc">${esc(l.summary)}</p>
+        <div class="win-chips">
+          <span class="chip is-accent">${esc(l.catPt)}</span>
+          <span class="chip">${esc(l.model)}</span>
+          <span class="chip">${esc(mediaTag)}</span>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  function renderLessons() {
+    const list = C.lessons.filter(lessonMatches);
+    document.getElementById('lessons-count').textContent = `${list.length} ${list.length === 1 ? 'item' : 'itens'}`;
+    const featEl = document.getElementById('lessons-featured');
+    const gridEl = document.getElementById('lessons-grid');
+
+    if (!list.length) {
+      featEl.innerHTML = '';
+      gridEl.innerHTML = '<div class="empty-state">Nenhuma lição encontrada para este filtro ou busca.</div>';
+      return;
+    }
+
+    featEl.innerHTML = lessonCardHtml(list[0], true);
+    gridEl.innerHTML = list.slice(1).map((l) => lessonCardHtml(l, false)).join('');
+  }
+
+  // 4. REFERENCE SITES
+  function renderRefs() {
+    const container = document.getElementById('refs-groups');
+    const groupsOrder = [
+      'Cinema e Referências Visuais',
+      'Edição, Câmera e Pós-Produção',
+      'Músicas, Foley e SFX',
+      'Modelos, LoRAs e Workflows',
+    ];
+    const filtered = C.filmLinks.filter((f) => {
+      if (!searchQuery) return true;
+      return norm(`${f.name} ${f.domain} ${f.group} ${f.desc} ${f.descEn}`).includes(searchQuery);
+    });
+
+    if (!filtered.length) {
+      container.innerHTML = '<div class="empty-state">Nenhum site de referência corresponde à busca.</div>';
+      return;
+    }
+
+    container.innerHTML = groupsOrder
+      .map((g) => {
+        const items = filtered.filter((f) => f.group === g);
+        if (!items.length) return '';
+        const cards = items
+          .map((f) => {
+            const initials = f.name
+              .split(/\s+/)
+              .slice(0, 2)
+              .map((w) => w[0])
+              .join('')
+              .toUpperCase();
+            const iconHtml = f.icon
+              ? `<img src="${esc(f.icon)}" alt="${esc(f.name)}" />`
+              : esc(initials);
+            return `
+          <article class="win-card">
+            <div class="win-bar">
+              <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+              <a class="win-address" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.domain)}</a>
+              <span class="win-badge">Abrir</span>
+            </div>
+            <div class="win-info">
+              <div class="ref-head">
+                <div class="ref-icon">${iconHtml}</div>
+                <div class="ref-meta">
+                  <h3 class="win-title">${esc(f.name)}</h3>
+                  <div class="ref-domain">${esc(f.domain)}</div>
+                </div>
+              </div>
+              <p class="win-desc">${esc(f.desc)}</p>
+              <div class="media-actions">
+                <a class="btn-link is-primary" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">Visitar site</a>
+                <button type="button" class="btn-link" data-copy="${esc(f.url)}">Copiar link</button>
+              </div>
+            </div>
+          </article>`;
+          })
+          .join('');
+        return `<h3 class="ref-group-title">${esc(g)}</h3><div class="win-grid">${cards}</div>`;
+      })
+      .join('');
+  }
+
+  // 5. GITHUB REPOS
+  function renderRepos() {
+    const grid = document.getElementById('repos-grid');
+    const filtered = C.githubRepos.filter((r) => {
+      if (!searchQuery) return true;
+      return norm(`${r.repo} ${r.name} ${r.desc} ${r.descEn}`).includes(searchQuery);
+    });
+    if (!filtered.length) {
+      grid.innerHTML = '<div class="empty-state">Nenhum repositório corresponde à busca.</div>';
+      return;
+    }
+    grid.innerHTML = filtered
+      .map((r) => {
+        const cloneCmd = `git clone ${r.url}.git`;
+        return `
+      <article class="win-card">
+        <div class="win-bar">
+          <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+          <a class="win-address" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">github.com/${esc(r.repo)}</a>
+          <span class="win-badge">${esc(r.stars)} stars</span>
+        </div>
+        <div class="win-info">
+          <h3 class="win-title">${esc(r.name)}</h3>
+          <p class="win-desc">${esc(r.desc)}</p>
+          <div class="cmd-box">
+            <code>${esc(cloneCmd)}</code>
+            <button type="button" class="copy-mini" data-copy="${esc(cloneCmd)}">Copiar</button>
+          </div>
+        </div>
+      </article>`;
+      })
+      .join('');
+  }
+
+  // 6. GALLERY
+  function renderGallery() {
+    const grid = document.getElementById('gallery-grid');
+    if (activeMediaTab === 'videos') {
+      const items = C.media.videos.filter((v) => !searchQuery || norm(`${v.title} ${v.name} ${v.catPt}`).includes(searchQuery));
+      if (!items.length) {
+        grid.innerHTML = '<div class="empty-state">Nenhum vídeo corresponde à busca.</div>';
+        return;
+      }
+      grid.innerHTML = items
+        .map(
+          (v) => `
+        <article class="win-card">
+          <div class="win-bar">
+            <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+            <div class="win-address">${esc(v.name)}</div>
+            <span class="win-badge">${esc(v.catPt)}</span>
+          </div>
+          <div class="win-shot">
+            <video controls preload="none" playsinline poster="${esc(v.poster || '')}">
+              <source src="${esc(v.url)}" type="video/mp4" />
+            </video>
+          </div>
+          <div class="win-info">
+            <h3 class="win-title">${esc(v.title)}</h3>
+            <div class="media-actions">
+              <a class="btn-link is-primary" href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">Baixar MP4 original</a>
+              <button type="button" class="btn-link" data-copy="${esc(v.url)}">Copiar URL</button>
+            </div>
+          </div>
+        </article>`
+        )
+        .join('');
+    } else if (activeMediaTab === 'images') {
+      const items = C.media.images.filter((im) => !searchQuery || norm(im.name).includes(searchQuery));
+      if (!items.length) {
+        grid.innerHTML = '<div class="empty-state">Nenhuma imagem corresponde à busca.</div>';
+        return;
+      }
+      grid.innerHTML = items
+        .map(
+          (im) => `
+        <article class="win-card">
+          <div class="win-bar">
+            <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+            <div class="win-address">${esc(im.name)}</div>
+            <span class="win-badge">Local</span>
+          </div>
+          <div class="win-shot">
+            <img src="${esc(im.local)}" alt="${esc(im.name)}" loading="lazy" decoding="async" />
+          </div>
+          <div class="win-info">
+            <div class="media-actions">
+              <a class="btn-link is-primary" href="${esc(im.local)}" target="_blank" rel="noopener noreferrer">Abrir imagem</a>
+              <a class="btn-link" href="${esc(im.local)}" download>Baixar arquivo</a>
+            </div>
+          </div>
+        </article>`
+        )
+        .join('');
+    } else {
+      grid.innerHTML = C.heroReel
+        .map(
+          (r) => `
+        <article class="win-card">
+          <div class="win-bar">
+            <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
+            <div class="win-address">hero-reel · ${esc(r.label)}</div>
+            <span class="win-badge">MP4</span>
+          </div>
+          <div class="win-shot">
+            <video controls preload="none" playsinline poster="${esc(r.poster || '')}">
+              <source src="${esc(r.src)}" type="video/mp4" />
+            </video>
+          </div>
+          <div class="win-info">
+            <h3 class="win-title">${esc(r.label)}</h3>
+            <div class="media-actions">
+              <a class="btn-link is-primary" href="${esc(r.src)}" target="_blank" rel="noopener noreferrer">Baixar MP4 original</a>
+            </div>
+          </div>
+        </article>`
+        )
+        .join('');
+    }
+  }
+
+  // 7. MODAL
+  const backdrop = document.getElementById('modal-backdrop');
+  const modalBody = document.getElementById('modal-body');
+  const modalAddr = document.getElementById('modal-address');
+
+  function openLessonModal(index) {
+    const l = C.lessons.find((x) => x.index === Number(index));
+    if (!l) return;
+    modalAddr.textContent = `aifilm2027.xyz/#lesson-${l.num} · ${l.model}`;
+    const mediaHtml =
+      l.mediaType === 'video'
+        ? `<video controls playsinline poster="${esc(l.poster || '')}"><source src="${esc(l.mediaRemote)}" type="video/mp4" /></video>`
+        : `<img src="${esc(l.poster)}" alt="${esc(l.title)}" />`;
+
+    const stepsHtml = l.steps.length
+      ? `<div class="modal-panel"><h3>Passo a passo</h3><ol>${l.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></div>`
+      : '';
+
+    const p = l.principles;
+    const principlesHtml =
+      Array.isArray(p) && p.length >= 6
+        ? `<div class="principle-grid">
+            <div class="modal-panel"><h3>${esc(p[0])}</h3><p class="win-desc">${esc(p[1])}</p><p class="win-desc" style="margin-top:6px">${esc(p[2])}</p></div>
+            <div class="modal-panel"><h3>${esc(p[3])}</h3><p class="win-desc">${esc(p[4])}</p><p class="win-desc" style="margin-top:6px">${esc(p[5])}</p></div>
+          </div>
+          ${p[6] ? `<div class="modal-panel"><h3>Dúvida comum: ${esc(p[6])}</h3><p class="win-desc">${esc(p[7])}</p></div>` : ''}`
+        : '';
+
+    const practiceHtml = l.practicePrompt
+      ? `<div class="modal-panel">
+          <div class="prompt-head"><h3>Prompt de prática</h3><button type="button" class="btn-link is-primary" data-copy-id="practice-prompt">Copiar prompt</button></div>
+          <pre class="prompt-pre" id="practice-prompt">${esc(l.practicePrompt)}</pre>
+        </div>`
+      : '';
+
+    const fullHtml = l.fullPrompt
+      ? `<div class="modal-panel">
+          <div class="prompt-head"><h3>Prompt completo da cena original</h3><button type="button" class="btn-link is-primary" data-copy-id="full-prompt">Copiar prompt</button></div>
+          <pre class="prompt-pre" id="full-prompt">${esc(l.fullPrompt)}</pre>
+        </div>`
+      : '';
+
+    modalBody.innerHTML = `
+      <div>
+        <div class="win-chips" style="margin-bottom:8px">
+          <span class="chip is-accent">${esc(l.catPt)}</span>
+          <span class="chip">${esc(l.platform)}</span>
+          <span class="chip">${esc(l.model)}</span>
+          ${l.tag ? `<span class="chip">${esc(l.tag)}</span>` : ''}
+        </div>
+        <h2 class="modal-title" id="modal-title"><span class="win-title-num">${l.num}</span>${esc(l.title)}</h2>
+        <p class="win-desc" style="margin-top:6px">${esc(l.summary)}</p>
+      </div>
+      <div class="modal-media">${mediaHtml}</div>
+      <div class="media-actions">
+        ${l.mediaType === 'video' ? `<a class="btn-link is-primary" href="${esc(l.mediaRemote)}" target="_blank" rel="noopener noreferrer">Baixar vídeo original (MP4)</a>` : `<a class="btn-link is-primary" href="${esc(l.poster)}" download>Baixar imagem</a>`}
+        ${l.url ? `<a class="btn-link" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">Abrir ferramenta (${esc(l.platform)})</a>` : ''}
+      </div>
+      ${stepsHtml}
+      ${practiceHtml}
+      ${l.tip ? `<div class="modal-panel"><h3>Dica técnica</h3><p class="win-desc">${esc(l.tip)}</p></div>` : ''}
+      ${principlesHtml}
+      ${fullHtml}
+    `;
+
+    backdrop.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    backdrop.hidden = true;
+    document.body.style.overflow = '';
+    modalBody.innerHTML = '';
+  }
+
+  document.getElementById('modal-close').addEventListener('click', closeModal);
+  backdrop.addEventListener('click', (e) => {
+    if (e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !backdrop.hidden) closeModal();
+  });
+
+  // Delegated click handlers
+  document.addEventListener('click', (e) => {
+    const copyIdBtn = e.target.closest('[data-copy-id]');
+    if (copyIdBtn) {
+      const target = document.getElementById(copyIdBtn.dataset.copyId);
+      if (target) copyText(target.textContent, copyIdBtn);
+      return;
+    }
+    const copyBtn = e.target.closest('[data-copy]');
+    if (copyBtn) {
+      e.stopPropagation();
+      copyText(copyBtn.dataset.copy, copyBtn);
+      return;
+    }
+    const openEl = e.target.closest('[data-open-lesson]');
+    if (openEl && !e.target.closest('a')) {
+      openLessonModal(openEl.dataset.openLesson);
+    }
+  });
+
+  // Gallery tabs
+  document.querySelectorAll('.tab-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach((b) => {
+        b.classList.remove('is-active');
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('is-active');
+      btn.setAttribute('aria-selected', 'true');
+      activeMediaTab = btn.dataset.tab;
+      renderGallery();
+    });
+  });
+
+  // Search
+  document.getElementById('search-input').addEventListener('input', (e) => {
+    searchQuery = norm(e.target.value.trim());
+    renderLessons();
+    renderRefs();
+    renderRepos();
+    renderGallery();
+  });
+
+  // Initial render
+  renderCover();
+  renderFilters();
+  renderLessons();
+  renderRefs();
+  renderRepos();
+  renderGallery();
+})();

@@ -1,0 +1,5 @@
+# Keep heavy raw video files locally (591 MB), commit optimized images & full metadata for fast GitHub Pages
+assets/videos/
+*.tmp
+.DS_Store
+Thumbs.db
