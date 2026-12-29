@@ -636,13 +636,29 @@ code, pre {
   object-fit: contain;
 }
 
-.ref-meta {
-  min-width: 0;
+.ref-icon.repo-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.star-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--ink-soft);
+}
+
+.star-badge svg {
+  color: var(--accent);
 }
 
 .ref-domain {
   font-size: 11.5px;
   color: var(--ink-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
 }
 
 .cmd-box {

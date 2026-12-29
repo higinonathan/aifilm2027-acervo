@@ -325,12 +325,15 @@
       .join('');
   }
 
-  // 5. GITHUB REPOS
+  // 5. GITHUB REPOS (with real owner avatars & crisp SVG icons)
+  const GH_SVG = '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"/></svg>';
+  const STAR_SVG = '<svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25z"/></svg>';
+
   function renderRepos() {
     const grid = document.getElementById('repos-grid');
     const filtered = C.githubRepos.filter((r) => {
       if (!searchQuery) return true;
-      return norm(`${r.repo} ${r.name} ${r.desc} ${r.descEn}`).includes(searchQuery);
+      return norm(`${r.repo} ${r.name} ${r.owner || ''} ${r.desc} ${r.descEn}`).includes(searchQuery);
     });
     if (!filtered.length) {
       grid.innerHTML = '<div class="empty-state">Nenhum repositório corresponde à busca.</div>';
@@ -339,15 +342,25 @@
     grid.innerHTML = filtered
       .map((r) => {
         const cloneCmd = `git clone ${r.url}.git`;
+        const owner = r.owner || r.repo.split('/')[0];
+        const avatarHtml = r.avatar
+          ? `<img src="${esc(r.avatar)}" alt="${esc(owner)}" loading="lazy" />`
+          : GH_SVG;
         return `
       <article class="win-card">
         <div class="win-bar">
           <div class="win-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div>
           <a class="win-address" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">github.com/${esc(r.repo)}</a>
-          <span class="win-badge">${esc(r.stars)} stars</span>
+          <span class="win-badge star-badge">${STAR_SVG}<span>${esc(r.stars)}</span></span>
         </div>
         <div class="win-info">
-          <h3 class="win-title">${esc(r.name)}</h3>
+          <div class="ref-head">
+            <div class="ref-icon repo-avatar">${avatarHtml}</div>
+            <div class="ref-meta">
+              <h3 class="win-title">${esc(r.name)}</h3>
+              <div class="ref-domain">${GH_SVG} <span>${esc(r.repo)}</span></div>
+            </div>
+          </div>
           <p class="win-desc">${esc(r.desc)}</p>
           <div class="cmd-box">
             <code>${esc(cloneCmd)}</code>

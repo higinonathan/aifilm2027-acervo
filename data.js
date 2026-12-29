@@ -1321,7 +1321,7 @@ window.CATALOG = {
       "domain": "shotdeck.com",
       "url": "https://shotdeck.com",
       "group": "Cinema e Referencias Visuais",
-      "desc": "Banco pesquisavel com mais de 2 milhoes de frames de cinema, filtraveis por lente, iluminacao e paleta de cores.",
+      "desc": "Banco pesquisável com mais de 2 milhões de frames de cinema, filtráveis por lente, iluminação e paleta de cores.",
       "descEn": "Searchable database of 2M+ cinema frames filterable by lens, lighting & color palette.",
       "icon": "assets/site/icons/shotdeck.com.png"
     },
@@ -1330,7 +1330,7 @@ window.CATALOG = {
       "domain": "eyecannndy.com",
       "url": "https://eyecannndy.com",
       "group": "Edicao, Camera e Pos-Producao",
-      "desc": "Enciclopedia visual de movimentos de câmera e transicoes (whip pan, dolly zoom, snorricam, match cut) em GIFs.",
+      "desc": "Enciclopédia visual de movimentos de câmera e transições (whip pan, dolly zoom, snorricam, match cut) em GIFs.",
       "descEn": "Visual encyclopedia of camera moves (whip pan, dolly zoom, snorricam, match cut) in GIFs.",
       "icon": "assets/site/icons/eyecannndy.com.ico"
     },
@@ -1339,7 +1339,7 @@ window.CATALOG = {
       "domain": "film-grab.com",
       "url": "https://film-grab.com",
       "group": "Cinema e Referencias Visuais",
-      "desc": "Arquivo gratuito de stills de filmes em alta resolucao para estudar color grading, enquadramento e proporcoes.",
+      "desc": "Arquivo gratuito de stills de filmes em alta resolução para estudar color grading, enquadramento e proporções.",
       "descEn": "Free high-res movie still archive to study color grading, blocking & aspect ratios.",
       "icon": "assets/site/icons/film-grab.com.png"
     },
@@ -1348,7 +1348,7 @@ window.CATALOG = {
       "domain": "flim.ai",
       "url": "https://flim.ai",
       "group": "Cinema e Referencias Visuais",
-      "desc": "Biblioteca de cenas com busca por IA para montar lookbooks, moodboards e referencias de luz.",
+      "desc": "Biblioteca de cenas com busca por IA para montar lookbooks, moodboards e referências de luz.",
       "descEn": "AI-searchable film still library for building lookbooks, moodboards & lighting references.",
       "icon": "assets/site/icons/flim.ai.png"
     },
@@ -1357,7 +1357,7 @@ window.CATALOG = {
       "domain": "frameset.app",
       "url": "https://frameset.app",
       "group": "Cinema e Referencias Visuais",
-      "desc": "Busca de frames de comerciais, clipes musicais e cinema com creditos de diretor, diretor de fotografia e tags de luz.",
+      "desc": "Busca de frames de comerciais, clipes musicais e cinema com créditos de diretor, diretor de fotografia e tags de luz.",
       "descEn": "Commercial, music video & cinema frame search with director/DP credits & lighting tags.",
       "icon": "assets/site/icons/frameset.app.png"
     },
@@ -1366,7 +1366,7 @@ window.CATALOG = {
       "domain": "blackmagicdesign.com",
       "url": "https://www.blackmagicdesign.com/products/davinciresolve",
       "group": "Edicao, Camera e Pos-Producao",
-      "desc": "Suite profissional gratuita de edicao e cor para cortes precisos, halation, LUTs e grao de filme 35mm.",
+      "desc": "Suíte profissional gratuita de edição e cor para cortes precisos, halation, LUTs e grão de filme 35mm.",
       "descEn": "Free pro NLE & color suite for 10-frame head/tail trims, halation, LUTs & 35mm grain.",
       "icon": "assets/site/icons/blackmagicdesign.com.png"
     },
@@ -1375,7 +1375,7 @@ window.CATALOG = {
       "domain": "freesound.org",
       "url": "https://freesound.org",
       "group": "Musicas, Foley e SFX",
-      "desc": "Biblioteca gratuita sob licenca Creative Commons com foley seco, room tone, passos e gravacoes de ambiente.",
+      "desc": "Biblioteca gratuita sob licença Creative Commons com foley seco, room tone, passos e gravações de ambiente.",
       "descEn": "Free Creative Commons dry foley, room tone, footsteps & ambient field recordings.",
       "icon": "assets/site/icons/freesound.org.png"
     },
@@ -1384,7 +1384,7 @@ window.CATALOG = {
       "domain": "elevenlabs.io",
       "url": "https://elevenlabs.io/sound-effects",
       "group": "Musicas, Foley e SFX",
-      "desc": "Geracao de efeitos sonoros (text-to-SFX) e vozes para foley customizado, impactos e dialogos.",
+      "desc": "Geração de efeitos sonoros (text-to-SFX) e vozes para foley customizado, impactos e diálogos.",
       "descEn": "Text-to-SFX & voiceover generation for custom foley, impacts & dialogue tracks.",
       "icon": "assets/site/icons/elevenlabs.io.png"
     },
@@ -1411,7 +1411,7 @@ window.CATALOG = {
       "domain": "blender.org",
       "url": "https://www.blender.org",
       "group": "Edicao, Camera e Pos-Producao",
-      "desc": "Bloqueio 3D gratuito e pre-visualizacao de movimento de câmera para exportar passes de depth e canny.",
+      "desc": "Bloqueio 3D gratuito e pré-visualização de movimento de câmera para exportar passes de depth e canny.",
       "descEn": "Free 3D blocking & camera-path pre-vis to export depth/canny passes into AI video.",
       "icon": "assets/site/icons/blender.org.png"
     }
@@ -1422,24 +1422,30 @@ window.CATALOG = {
       "name": "ComfyUI",
       "stars": "153k",
       "url": "https://github.com/Comfy-Org/ComfyUI",
-      "desc": "Motor local baseado em nos para pipelines de imagem, video, ControlNet e producao audiovisual com IA.",
-      "descEn": "Node-based local engine for image, video, ControlNet & multi-pass AI film pipelines."
+      "desc": "Motor local baseado em nós para pipelines de imagem, vídeo, ControlNet e produção audiovisual com IA.",
+      "descEn": "Node-based local engine for image, video, ControlNet & multi-pass AI film pipelines.",
+      "owner": "Comfy-Org",
+      "avatar": "assets/site/repos/Comfy-Org.png"
     },
     {
       "repo": "FFmpeg/FFmpeg",
       "name": "FFmpeg",
       "stars": "70.8k",
       "url": "https://github.com/FFmpeg/FFmpeg",
-      "desc": "CLI para cortes quadro a quadro, mixagem de audio, grao 35mm, redimensionamento e exportacao final.",
-      "descEn": "Frame-accurate trimming, audio muxing, 35mm grain, scaling & final export CLI."
+      "desc": "CLI para cortes quadro a quadro, mixagem de áudio, grão 35mm, redimensionamento e exportação final.",
+      "descEn": "Frame-accurate trimming, audio muxing, 35mm grain, scaling & final export CLI.",
+      "owner": "FFmpeg",
+      "avatar": "assets/site/repos/FFmpeg.png"
     },
     {
       "repo": "upscayl/upscayl",
       "name": "Upscayl",
       "stars": "55k",
       "url": "https://github.com/upscayl/upscayl",
-      "desc": "Upscaler 4K local e gratuito baseado em Real-ESRGAN para aumentar nitidez de keyframes e stills.",
-      "descEn": "Free local 4K AI upscaler powered by Real-ESRGAN for sharpening keyframes & stills."
+      "desc": "Upscaler 4K local e gratuito baseado em Real-ESRGAN para aumentar a nitidez de keyframes e stills.",
+      "descEn": "Free local 4K AI upscaler powered by Real-ESRGAN for sharpening keyframes & stills.",
+      "owner": "upscayl",
+      "avatar": "assets/site/repos/upscayl.png"
     },
     {
       "repo": "black-forest-labs/flux",
@@ -1447,71 +1453,89 @@ window.CATALOG = {
       "stars": "26.1k",
       "url": "https://github.com/black-forest-labs/flux",
       "desc": "Modelo base open-weight para stills fotorrealistas e keyframes (Dev, Kontext e Fill).",
-      "descEn": "Open-weight photoreal still & keyframe foundation model (Dev, Kontext & Fill)."
+      "descEn": "Open-weight photoreal still & keyframe foundation model (Dev, Kontext & Fill).",
+      "owner": "black-forest-labs",
+      "avatar": "assets/site/repos/black-forest-labs.png"
     },
     {
       "repo": "Wan-Video/Wan2.2",
       "name": "Wan2.2",
       "stars": "21k",
       "url": "https://github.com/Wan-Video/Wan2.2",
-      "desc": "Modelo MoE open-source de video para T2V, I2V e controle de camera cinematografico.",
-      "descEn": "Open-source MoE video foundation model for cinematic T2V, I2V & camera control."
+      "desc": "Modelo MoE open-source de vídeo para T2V, I2V e controle de câmera cinematográfico.",
+      "descEn": "Open-source MoE video foundation model for cinematic T2V, I2V & camera control.",
+      "owner": "Wan-Video",
+      "avatar": "assets/site/repos/Wan-Video.png"
     },
     {
       "repo": "facebookresearch/sam2",
       "name": "SAM 2",
       "stars": "20.4k",
       "url": "https://github.com/facebookresearch/sam2",
-      "desc": "Segmentacao de video em tempo real para rotoscopia e mascaras de VFX.",
-      "descEn": "Promptable real-time video segmentation for instant rotoscoping & VFX masking."
+      "desc": "Segmentação de vídeo em tempo real para rotoscopia e máscaras de VFX.",
+      "descEn": "Promptable real-time video segmentation for instant rotoscoping & VFX masking.",
+      "owner": "facebookresearch",
+      "avatar": "assets/site/repos/facebookresearch.png"
     },
     {
       "repo": "lllyasviel/FramePack",
       "name": "FramePack",
       "stars": "17.5k",
       "url": "https://github.com/lllyasviel/FramePack",
-      "desc": "Geracao de video I2V por predicao do proximo quadro, capaz de rodar clipes longos em GPUs domesticas.",
-      "descEn": "Next-frame-prediction video diffusion that runs 60s I2V clips locally on consumer GPUs."
+      "desc": "Geração de vídeo I2V por predição do próximo quadro, capaz de rodar clipes longos em GPUs domésticas.",
+      "descEn": "Next-frame-prediction video diffusion that runs 60s I2V clips locally on consumer GPUs.",
+      "owner": "lllyasviel",
+      "avatar": "assets/site/repos/lllyasviel.png"
     },
     {
       "repo": "Tencent-Hunyuan/HunyuanVideo",
       "name": "HunyuanVideo",
       "stars": "13k",
       "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
-      "desc": "Modelo open-source de video com movimento intenso, fisica e iluminacao consistentes.",
-      "descEn": "High-motion open-source cinema video model with strong physics & lighting."
+      "desc": "Modelo open-source de vídeo com movimento intenso, física e iluminação consistentes.",
+      "descEn": "High-motion open-source cinema video model with strong physics & lighting.",
+      "owner": "Tencent-Hunyuan",
+      "avatar": "assets/site/repos/Tencent-Hunyuan.png"
     },
     {
       "repo": "ostris/ai-toolkit",
       "name": "AI Toolkit",
       "stars": "12k",
       "url": "https://github.com/ostris/ai-toolkit",
-      "desc": "Suite local completa para treinar LoRAs e travar identidade de personagens, rostos e estilos.",
-      "descEn": "All-in-one local LoRA training suite to lock consistent characters, faces & film styles."
+      "desc": "Suíte local completa para treinar LoRAs e travar identidade de personagens, rostos e estilos.",
+      "descEn": "All-in-one local LoRA training suite to lock consistent characters, faces & film styles.",
+      "owner": "ostris",
+      "avatar": "assets/site/repos/ostris.png"
     },
     {
       "repo": "Lightricks/LTX-Video",
       "name": "LTX-Video",
       "stars": "11.9k",
       "url": "https://github.com/Lightricks/LTX-Video",
-      "desc": "Gerador DiT rapido com condicionamento por keyframe e previas locais quase em tempo real.",
-      "descEn": "Fast DiT video generator with keyframe conditioning & near-real-time local previews."
+      "desc": "Gerador DiT rápido com condicionamento por keyframe e prévias locais quase em tempo real.",
+      "descEn": "Fast DiT video generator with keyframe conditioning & near-real-time local previews.",
+      "owner": "Lightricks",
+      "avatar": "assets/site/repos/Lightricks.png"
     },
     {
       "repo": "kijai/ComfyUI-WanVideoWrapper",
       "name": "WanVideoWrapper",
       "stars": "6.9k",
       "url": "https://github.com/kijai/ComfyUI-WanVideoWrapper",
-      "desc": "Nos essenciais no ComfyUI para Wan video, aceleracao TeaCache, LoRAs e controle de primeiro/ultimo quadro.",
-      "descEn": "Essential ComfyUI nodes for Wan video, TeaCache speedups, LoRAs & first/last-frame control."
+      "desc": "Nós essenciais no ComfyUI para Wan vídeo, aceleração TeaCache, LoRAs e controle de primeiro/último quadro.",
+      "descEn": "Essential ComfyUI nodes for Wan video, TeaCache speedups, LoRAs & first/last-frame control.",
+      "owner": "kijai",
+      "avatar": "assets/site/repos/kijai.png"
     },
     {
       "repo": "Kosinkadink/ComfyUI-VideoHelperSuite",
       "name": "VideoHelperSuite",
       "stars": "2k",
       "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite",
-      "desc": "Nos de entrada e saida de video no ComfyUI para sequencias de quadros, muxing de audio e renderizacao em lote.",
-      "descEn": "ComfyUI video I/O nodes for frame sequences, audio muxing & batch shot rendering."
+      "desc": "Nós de entrada e saída de vídeo no ComfyUI para sequências de quadros, muxing de áudio e renderização em lote.",
+      "descEn": "ComfyUI video I/O nodes for frame sequences, audio muxing & batch shot rendering.",
+      "owner": "Kosinkadink",
+      "avatar": "assets/site/repos/Kosinkadink.png"
     }
   ],
   "media": {
