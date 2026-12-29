@@ -6,6 +6,8 @@
   let searchQuery = '';
   let activeMediaTab = 'videos';
   let videoObserver = null;
+  let pipObserver = null;
+  let pipDismissed = false;
   let modalOpen = false;
 
   const esc = (s) =>
@@ -453,6 +455,69 @@
   const modalBody = document.getElementById('modal-body');
   const modalAddr = document.getElementById('modal-address');
 
+  function setupModalPip() {
+    if (pipObserver) {
+      pipObserver.disconnect();
+      pipObserver = null;
+    }
+    const slot = document.getElementById('modal-media-slot');
+    const media = document.getElementById('modal-media');
+    const mv = document.getElementById('modal-video');
+    if (!slot || !media || !mv) return;
+
+    pipDismissed = false;
+
+    const topBtn = document.getElementById('pip-top-btn');
+    const closeBtn = document.getElementById('pip-close-btn');
+    if (topBtn) {
+      topBtn.onclick = () => {
+        media.classList.remove('is-pip');
+        modalBody.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+    }
+    if (closeBtn) {
+      closeBtn.onclick = () => {
+        pipDismissed = true;
+        media.classList.remove('is-pip');
+      };
+    }
+
+    const nativePipBtn = document.getElementById('native-pip-btn');
+    if (nativePipBtn) {
+      if (document.pictureInPictureEnabled && typeof mv.requestPictureInPicture === 'function') {
+        nativePipBtn.hidden = false;
+        nativePipBtn.onclick = async () => {
+          try {
+            if (document.pictureInPictureElement === mv) {
+              await document.exitPictureInPicture();
+            } else {
+              await mv.requestPictureInPicture();
+            }
+          } catch {}
+        };
+      } else {
+        nativePipBtn.hidden = true;
+      }
+    }
+
+    if ('IntersectionObserver' in window) {
+      pipObserver = new IntersectionObserver(
+        (entries) => {
+          const entry = entries[0];
+          if (!entry) return;
+          if (entry.isIntersecting) {
+            pipDismissed = false;
+            media.classList.remove('is-pip');
+          } else if (!pipDismissed && entry.boundingClientRect.bottom <= (entry.rootBounds ? entry.rootBounds.top + 80 : 120)) {
+            media.classList.add('is-pip');
+          }
+        },
+        { root: modalBody, threshold: 0.12 }
+      );
+      pipObserver.observe(slot);
+    }
+  }
+
   function openLessonModal(index) {
     const l = C.lessons.find((x) => x.index === Number(index));
     if (!l) return;
@@ -460,10 +525,10 @@
     pauseAllVideos();
     modalAddr.textContent = `aifilm2027.xyz/#lesson-${l.num} · ${l.model}`;
     const vidSrc = l.webVideo || l.mediaRemote;
-    const mediaHtml =
-      l.mediaType === 'video'
-        ? `<video id="modal-video" controls autoplay playsinline preload="auto" poster="${esc(l.poster || '')}"><source src="${esc(vidSrc)}" type="video/mp4" /></video>`
-        : `<img src="${esc(l.poster)}" alt="${esc(l.title)}" />`;
+    const isVideo = l.mediaType === 'video';
+    const mediaHtml = isVideo
+      ? `<video id="modal-video" controls autoplay playsinline preload="auto" poster="${esc(l.poster || '')}"><source src="${esc(vidSrc)}" type="video/mp4" /></video>`
+      : `<img src="${esc(l.poster)}" alt="${esc(l.title)}" />`;
 
     const stepsHtml = l.steps.length
       ? `<div class="modal-panel"><h3>Passo a passo</h3><ol>${l.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></div>`
@@ -504,9 +569,14 @@
         <h2 class="modal-title" id="modal-title"><span class="win-title-num">${l.num}</span>${esc(l.title)}</h2>
         <p class="win-desc" style="margin-top:6px">${esc(l.summary)}</p>
       </div>
-      <div class="modal-media">${mediaHtml}</div>
+      <div class="modal-media-slot" id="modal-media-slot">
+        <div class="modal-media" id="modal-media">
+          ${isVideo ? '<div class="pip-bar"><button type="button" class="pip-btn" id="pip-top-btn">Topo</button><button type="button" class="pip-btn" id="pip-close-btn">Fechar mini</button></div>' : ''}
+          ${mediaHtml}
+        </div>
+      </div>
       <div class="media-actions">
-        ${l.mediaType === 'video' ? `<a class="btn-link is-primary" href="${esc(vidSrc)}" download>Baixar vídeo MP4</a><a class="btn-link" href="${esc(l.mediaRemote)}" target="_blank" rel="noopener noreferrer">Original HD (CDN)</a>` : `<a class="btn-link is-primary" href="${esc(l.poster)}" download>Baixar imagem</a>`}
+        ${isVideo ? `<a class="btn-link is-primary" href="${esc(vidSrc)}" download>Baixar vídeo MP4</a><button type="button" class="btn-link" id="native-pip-btn" hidden>PiP do navegador</button><a class="btn-link" href="${esc(l.mediaRemote)}" target="_blank" rel="noopener noreferrer">Original HD (CDN)</a>` : `<a class="btn-link is-primary" href="${esc(l.poster)}" download>Baixar imagem</a>`}
         ${l.url ? `<a class="btn-link" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">Abrir ferramenta (${esc(l.platform)})</a>` : ''}
       </div>
       ${stepsHtml}
@@ -518,21 +588,31 @@
 
     backdrop.hidden = false;
     document.body.style.overflow = 'hidden';
+    modalBody.scrollTop = 0;
     const mv = document.getElementById('modal-video');
     if (mv) {
       mv.play().catch(() => {});
+      setupModalPip();
     }
   }
 
   function closeModal() {
+    if (pipObserver) {
+      pipObserver.disconnect();
+      pipObserver = null;
+    }
     const mv = document.getElementById('modal-video');
     if (mv) {
+      if (document.pictureInPictureElement === mv) {
+        document.exitPictureInPicture().catch(() => {});
+      }
       mv.pause();
       mv.querySelectorAll('source').forEach((s) => s.removeAttribute('src'));
       mv.removeAttribute('src');
       mv.load();
     }
     modalOpen = false;
+    pipDismissed = false;
     backdrop.hidden = true;
     document.body.style.overflow = '';
     modalBody.innerHTML = '';
