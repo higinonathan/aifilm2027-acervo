@@ -571,6 +571,75 @@
         </div>`
       : '';
 
+    const studyHtml = l.study
+      ? `<div class="modal-panel">
+          <h3>${esc(l.study.whyHeading)}</h3>
+          <p class="win-desc">${esc(l.study.whyBody)}</p>
+          <div class="principle-grid" style="margin-top:10px">
+            <div class="modal-panel" style="background:var(--paper)"><h3>Exercício prático</h3><p class="win-desc">${esc(l.study.exercise)}</p></div>
+            <div class="modal-panel" style="background:var(--paper)"><h3>Experimento</h3><p class="win-desc">${esc(l.study.experiment)}</p></div>
+          </div>
+        </div>`
+      : '';
+
+    const fp = l.frameBreakdown;
+    const framesHtml = fp
+      ? `<div class="modal-panel">
+          <h3>Análise de frames (${isVideo ? 'clique para pular no vídeo' : 'estudo de enquadramento'})</h3>
+          ${
+            fp.f1 && fp.f2
+              ? `<div class="frame-pair-grid">
+                  <div class="frame-card ${isVideo ? 'is-seekable' : ''}" ${isVideo ? `data-seek="${fp.t1}"` : ''}>
+                    <img src="${esc(fp.f1)}" alt="${esc(fp.c1)}" loading="lazy" />
+                    <div class="frame-cap"><span class="frame-ts">${Number(fp.t1).toFixed(1)} s</span>${esc(fp.c1)}</div>
+                  </div>
+                  <div class="frame-card ${isVideo ? 'is-seekable' : ''}" ${isVideo ? `data-seek="${fp.t2}"` : ''}>
+                    <img src="${esc(fp.f2)}" alt="${esc(fp.c2)}" loading="lazy" />
+                    <div class="frame-cap"><span class="frame-ts">${Number(fp.t2).toFixed(1)} s</span>${esc(fp.c2)}</div>
+                  </div>
+                </div>`
+              : `<div class="frame-pair-grid">
+                  <div class="frame-card"><div class="frame-cap"><span class="frame-ts">Parte 1</span>${esc(fp.c1)}</div></div>
+                  <div class="frame-card"><div class="frame-cap"><span class="frame-ts">Parte 2</span>${esc(fp.c2)}</div></div>
+                </div>`
+          }
+          ${fp.note ? `<p class="frame-note">${esc(fp.note)}</p>` : ''}
+        </div>`
+      : '';
+
+    const stripTags = (html) => String(html || '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"');
+    const ws = l.weakVsStrong;
+    const weakVsStrongHtml = ws
+      ? `<div class="modal-panel">
+          <h3>${esc(ws.title)}</h3>
+          <div class="craft-grid">
+            <div class="craft-pane">
+              <div class="craft-pane-head">
+                <span class="craft-badge is-weak">Prompt fraco</span>
+              </div>
+              <p class="craft-prompt-text">${ws.weakHtml}</p>
+              <p class="craft-why"><strong>Por que falha:</strong> ${esc(ws.diagnosis)}</p>
+            </div>
+            <div class="craft-pane">
+              <div class="craft-pane-head">
+                <span class="craft-badge is-strong">Reescrita do diretor</span>
+                <button type="button" class="btn-link is-primary" data-copy="${esc(stripTags(ws.strongHtml))}">Copiar reescrita</button>
+              </div>
+              <p class="craft-prompt-text">${ws.strongHtml}</p>
+              <p class="craft-why"><strong>Por que funciona:</strong> ${esc(ws.why)}</p>
+            </div>
+          </div>
+          ${
+            ws.template
+              ? `<div class="template-box">
+                  <div class="prompt-head"><h3>Template inicial (troque os [colchetes])</h3><button type="button" class="btn-link is-primary" data-copy-id="starter-template">Copiar template</button></div>
+                  <pre class="prompt-pre" id="starter-template">${esc(ws.template)}</pre>
+                </div>`
+              : ''
+          }
+        </div>`
+      : '';
+
     modalBody.innerHTML = `
       <div>
         <div class="win-chips" style="margin-bottom:8px">
@@ -592,6 +661,9 @@
         ${isVideo ? `<a class="btn-link is-primary" href="${esc(vidSrc)}" download>Baixar vídeo MP4</a><button type="button" class="btn-link" id="native-pip-btn" hidden>PiP do navegador</button><a class="btn-link" href="${esc(l.mediaRemote)}" target="_blank" rel="noopener noreferrer">Original HD (CDN)</a>` : `<a class="btn-link is-primary" href="${esc(l.poster)}" download>Baixar imagem</a>`}
         ${l.url ? `<a class="btn-link" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">Abrir ferramenta (${esc(l.platform)})</a>` : ''}
       </div>
+      ${studyHtml}
+      ${framesHtml}
+      ${weakVsStrongHtml}
       ${stepsHtml}
       ${practiceHtml}
       ${l.tip ? `<div class="modal-panel"><h3>Dica técnica</h3><p class="win-desc">${esc(l.tip)}</p></div>` : ''}
@@ -642,6 +714,15 @@
 
   // Delegated click handlers
   document.addEventListener('click', (e) => {
+    const seekEl = e.target.closest('[data-seek]');
+    if (seekEl) {
+      const mv = document.getElementById('modal-video');
+      if (mv) {
+        mv.currentTime = Number(seekEl.dataset.seek) || 0;
+        mv.play().catch(() => {});
+      }
+      return;
+    }
     const copyIdBtn = e.target.closest('[data-copy-id]');
     if (copyIdBtn) {
       const target = document.getElementById(copyIdBtn.dataset.copyId);

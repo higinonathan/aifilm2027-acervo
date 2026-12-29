@@ -151,7 +151,30 @@ window.CATALOG = {
         "A câmera continua girando mesmo querendo só o movimento da tempestade. Como corrigir?",
         "Coloque \"Static locked-off tripod\" como as quatro primeiras palavras e remova termos como \"dynamic\" ou \"epic\"."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261227_023704_229c8e2b-f117-493a-a8f3-4f41dd050cca_a_dbc6fc.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261227_023704_229c8e2b-f117-493a-a8f3-4f41dd050cca_a_dbc6fc.mp4",
+      "study": {
+        "whyHeading": "Por que isso parece cinema de verdade",
+        "whyBody": "Observe o raio cortando o casco negro. Um sujeito pesado, uma paleta índigo, duas fontes de luz nomeadas (raio azul-elétrico + lanternas douradas balançando) e zero giro caótico de câmera.",
+        "exercise": "Escolha um sujeito dramático em um único clima. Nomeie duas fontes de luz (uma fria e uma quente) em vez de escrever \"cinematic lighting\".",
+        "experiment": "Gere um plano de 5 segundos com câmera travada e depois outro com push-in lento. Compare qual transmite mais peso e realismo."
+      },
+      "weakVsStrong": {
+        "title": "Elimine a aparência genérica de IA já no primeiro plano",
+        "weakHtml": "A pirate ship in a storm, <span class=\"craft-slop\">epic cinematic lighting, dynamic camera moves around, 8K masterpiece</span>.",
+        "diagnosis": "Palavras vagas geram brilho de CGI chapado e giro aleatório de câmera que destrói o peso da cena.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Locks tripod &amp; adds real film motion blur\">Locked-off 24mm wide shot, 180-degree shutter.</span> Dark three-masted hull cutting through heavy night swells. <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Cold top key + warm practical light = depth\">Electric-blue lightning overhead, warm golden deck lanterns swaying with gravity.</span>",
+        "why": "Uma trava de câmera + clima físico + duas fontes de luz contrastantes = cinema imediato.",
+        "template": "Locked-off [24mm / 35mm] shot, 180-degree shutter. [HEAVY SUBJECT] moving through [WEATHER / ENVIRONMENT]. Lit by [COLD LIGHT SOURCE] and [WARM ACCENT LIGHT], subtle 35mm film grain."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "O raio rompe a escuridão no casco.",
+        "f1": "assets/frames/l01_1.webp",
+        "t2": 3.4,
+        "c2": "Lanternas quentes ancoram o convés na tempestade.",
+        "f2": "assets/frames/l01_2.webp",
+        "note": "Observe como a luz, e não a tremedeira da câmera, cria o drama. Repare no céu índigo frio contra as lanternas douradas."
+      }
     },
     {
       "index": 2,
@@ -197,7 +220,30 @@ window.CATALOG = {
         "Os dois motociclistas estão nítidos, mas a rua parece de cabeça para baixo. O que falta?",
         "Mostre um pneu tocando o asfalto seco ao lado da borda da poça: uma âncora do mundo real resolve o horizonte."
       ],
-      "webVideo": null
+      "webVideo": null,
+      "study": {
+        "whyHeading": "Duas cidades, um único ponto de contato",
+        "whyBody": "Comece pelas pontas dos dedos. Elas dão escala humana à cidade invertida. O autor também coloca janelas quentes contra o céu azul profundo para manter a silhueta legível.",
+        "exercise": "Desenhe uma linha horizontal em um quadro retrato. Coloque um prédio acima e outro abaixo. Decida onde os personagens se encontram.",
+        "experiment": "Gere dois stills. No segundo, tire o ponto de encontro do centro. Qual versão se lê mais rápido em tamanho miniatura?"
+      },
+      "weakVsStrong": {
+        "title": "Troque \"iluminação cinematográfica\" por fontes reais",
+        "weakHtml": "Two cyclists in a puddle at night, <span class=\"craft-slop\">cinematic lighting, epic reflection, 8K photorealistic</span>.",
+        "diagnosis": "Brilho genérico mistura casacos escuros nos prédios e esconde qual lado está para cima.",
+        "strongHtml": "Low-angle 24mm near wet asphalt. <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Real ground edge anchors which way is up\">Dry curb and tire contact on the bottom edge</span> anchor the horizon. <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Bright backlight carves clean silhouettes\">Warm amber shop windows behind dark silhouettes</span>, cool blue-hour sky bounce.",
+        "why": "Fontes de luz nomeadas recortam silhuetas limpas e uma faixa de asfalto seco ancora o horizonte.",
+        "template": "Low-angle 24mm photograph of [SUBJECT] reflected in [SURFACE]. [GROUND ANCHOR] visible at bottom edge. Backlit by [WARM SOURCE] against [COOL SKY / SHADOWS]."
+      },
+      "frameBreakdown": {
+        "t1": 0,
+        "c1": "O horizonte invertido preenche o quadro.",
+        "f1": null,
+        "t2": 0,
+        "c2": "As duas figuras entregam a linha do horizonte.",
+        "f2": null,
+        "note": "Mova o recorte dos prédios até o ponto onde as mãos se tocam. Em que momento o espaço faz sentido?"
+      }
     },
     {
       "index": 3,
@@ -243,7 +289,30 @@ window.CATALOG = {
         "O mergulhador é pequeno, mas o objeto ainda parece miniatura. Por quê?",
         "Reduza o espaço vazio entre eles e adicione textura em escala humana, como rebites, ferrugem ou uma escada."
       ],
-      "webVideo": null
+      "webVideo": null,
+      "study": {
+        "whyHeading": "Qual é o tamanho daquele olho?",
+        "whyBody": "Cubra o mergulhador à esquerda. O olho poderia pertencer a algo do tamanho da sua mão. Traga o mergulhador de volta e a mesma forma fica gigantesca.",
+        "exercise": "Entregue um layout ao modelo. Reserve a metade direita para o olho e posicione uma silhueta familiar do lado oposto.",
+        "experiment": "Troque o mergulhador por um submersível. Mantenha o feixe apontado para o olho e compare a sensação de distância."
+      },
+      "weakVsStrong": {
+        "title": "Prove a escala com contato físico",
+        "weakHtml": "A <span class=\"craft-slop\">giant massive enormous</span> sea creature with a diver, <span class=\"craft-slop\">hyperrealistic epic</span>.",
+        "diagnosis": "Adjetivos de tamanho não ensinam perspectiva: água vazia faz objetos gigantes parecerem brinquedos.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Wide lens exaggerates size difference\">24mm wide-angle underwater lens.</span> Tiny diver on screen-left rests <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Physical touch locks both into one depth plane\">one gloved hand directly on the corroded rim</span> of a massive submerged structure <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Cropping the edge implies huge unseen mass\">exiting the right frame edge</span>.",
+        "why": "Contato direto trava os dois objetos no mesmo plano de profundidade e o recorte na borda sugere massa gigantesca.",
+        "template": "24mm wide-angle shot. Tiny [HUMAN SCALE REFERENCE] on screen-left touching the edge of massive [GIANT OBJECT] that extends past screen-right. [DIRECTIONAL LIGHT BEAM] cutting through haze."
+      },
+      "frameBreakdown": {
+        "t1": 0,
+        "c1": "Um anel de luz sem pista de escala.",
+        "f1": null,
+        "t2": 0,
+        "c2": "Um mergulhador faz o olho parecer colossal.",
+        "f2": null,
+        "note": "Dê zoom até o mergulhador sair do quadro e note como o tamanho fica ambíguo na hora."
+      }
     },
     {
       "index": 4,
@@ -295,7 +364,30 @@ window.CATALOG = {
         "O rosto bate, mas a jaqueta muda toda hora. Preciso de outro retrato?",
         "Não. Mantenha o retrato que funciona, adicione a jaqueta como segunda referência e nomeie um detalhe concreto, como dois botões de latão."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261227_034101_8e4ef17a-f61c-4133-9030-c373c19f881e_da2610.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261227_034101_8e4ef17a-f61c-4133-9030-c373c19f881e_da2610.mp4",
+      "study": {
+        "whyHeading": "Mantenha uma identidade em ângulos diferentes",
+        "whyBody": "Os grafismos do capacete e a jaqueta tornam o piloto reconhecível mesmo na névoa densa ao entardecer. O prompt trava a foto de referência em planos de acompanhamento, perfil e aberto.",
+        "exercise": "Prepare uma foto de referência nítida do seu personagem. Nomeie dois detalhes de silhueta ou figurino que precisam permanecer constantes.",
+        "experiment": "Pause no plano de acompanhamento, no perfil e no plano aberto. Anote o que ficou firme e gere de novo apenas o ângulo mais fraco."
+      },
+      "weakVsStrong": {
+        "title": "Pare o efeito fotocópia entre planos",
+        "weakHtml": "Generate Shot 2 from Shot 1’s <span class=\"craft-slop\">last frame</span>, then Shot 3 from Shot 2’s <span class=\"craft-slop\">last frame</span>; <span class=\"craft-slop\">flawless skin</span>.",
+        "diagnosis": "Encadear o último frame de cada clipe muta o rosto no terceiro plano e \"flawless skin\" deixa a pele de cera.",
+        "strongHtml": "Anchor every shot back to the <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Single master source stops face drift\">Master Reference (@Hero)</span>. 50mm lens, <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Kills waxy AI skin &amp; harsh shadow warping\">visible pores, matte skin, soft overcast daylight</span>, <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Repeatable clothing anchor holds identity\">consistent jacket silhouette</span>.",
+        "why": "Uma única Referência Mestra mantém os traços faciais travados e texturas reais eliminam o aspecto plástico.",
+        "template": "Medium 50mm shot of [@CHARACTER_REF] in [NEW LOCATION], wearing [SIGNATURE JACKET / DETAIL]. Visible pores, matte skin, soft overcast daylight, eye-level camera."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "Acompanhando o piloto pela névoa.",
+        "f1": "assets/frames/l04_1.webp",
+        "t2": 3.8,
+        "c2": "Segurando a silhueta no abraço.",
+        "f2": "assets/frames/l04_2.webp",
+        "note": "Acompanhe o capacete e a jaqueta na mudança de ângulo. Quais detalhes seguiram travados na pouca luz?"
+      }
     },
     {
       "index": 5,
@@ -347,7 +439,30 @@ window.CATALOG = {
         "Ela vira no tempo certo, mas olha direto para a lente. Como corrigir?",
         "Dê aos olhos um alvo físico fora de quadro (\"toward the window on screen-left\") e teste o olhar antes de adicionar o giro."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261224_014113_c29e8a78-b783-41f7-bd35-05c91dd3c9f8_68e420.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261224_014113_c29e8a78-b783-41f7-bd35-05c91dd3c9f8_68e420.mp4",
+      "study": {
+        "whyHeading": "Um reflexo com vida própria",
+        "whyBody": "A folha de personagem estabelece o visual. Em seguida, o autor corta para dentro do trem e a imagem no vidro ganha ação própria enquanto o passageiro segue dormindo.",
+        "exercise": "Crie uma referência com vista frontal e perfil. Descreva exatamente quando sair da folha e o que preenche a tela em seguida.",
+        "experiment": "Escreva ações separadas para o passageiro e para o reflexo. Assista aos primeiros 5 segundos duas vezes, seguindo um rosto diferente em cada uma."
+      },
+      "weakVsStrong": {
+        "title": "I2V Delta-Only + microatuação real",
+        "weakHtml": "Close-up of a <span class=\"craft-slop\">beautiful woman looking nervous in a car, wearing a dark coat, cinematic 8K</span>.",
+        "diagnosis": "Re-descrever a imagem estática confunde o modelo e \"nervous\" gera chacoalhadas aleatórias de cabeça.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Portrait lens + one slow move\">85mm lens, slow dolly-in.</span> <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Two-beat timing reads like real acting\">Her eyes shift to screen-left first; after a 1-second pause her head follows slightly.</span> <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Motivated light sells real motion\">Amber streetlight sweeps across rain on the windshield.</span>",
+        "why": "No I2V descreva apenas o que se move. O tempo em dois tempos (olhos, pausa, cabeça) parece atuação real.",
+        "template": "[LOCKED-OFF / SLOW DOLLY-IN]. [SUBJECT] holds still for one beat, then [SMALL EYE/HAND ACTION], followed by [SLIGHT HEAD/BODY TURN]. Background stays steady."
+      },
+      "frameBreakdown": {
+        "t1": 1.4,
+        "c1": "Um perfil e seu reflexo.",
+        "f1": "assets/frames/l05_1.webp",
+        "t2": 20,
+        "c2": "Rosto e reflexo preenchem o plano.",
+        "f2": "assets/frames/l05_2.webp",
+        "note": "Observe os olhos nos dois planos. O enquadramento fechado facilita ler pequenas mudanças de expressão."
+      }
     },
     {
       "index": 6,
@@ -397,7 +512,30 @@ window.CATALOG = {
         "Tudo cresce por igual como um recorte. O take serve?",
         "Só se você precisar de uma aproximação simples. Para profundidade real, adicione um objeto em primeiro plano e peça um único dolly-in lento."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261223_181628_b6ba1816-1564-489b-8a52-ddc5879ebd73_591b13.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261223_181628_b6ba1816-1564-489b-8a52-ddc5879ebd73_591b13.mp4",
+      "study": {
+        "whyHeading": "Uma queda, uma câmera",
+        "whyBody": "O briefing pede 8 segundos de descida contínua. Duas imagens de referência definem escalas distintas. Observe o momento em que a mão entra em quadro: a câmera mantém a mesma direção?",
+        "exercise": "Desenhe uma seta para o sujeito e outra para a câmera. Escreva uma frase dizendo como a distância entre elas muda.",
+        "experiment": "Use suas próprias referências de início e escala. Gere um teste curto e avance pelos frames escuros procurando cortes escondidos."
+      },
+      "weakVsStrong": {
+        "title": "Obedeça à Regra de Um Movimento",
+        "weakHtml": "Camera <span class=\"craft-slop\">zooms in while orbiting 360 and tilting down</span>, <span class=\"craft-slop\">dynamic epic camera</span>.",
+        "diagnosis": "Empilhar vários movimentos de câmera entorta paredes, distorce bordas e destrói a profundidade.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"One clean path gives smooth 3D parallax\">Single continuous slow dolly-in, 35mm lens, 180-degree shutter.</span> <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Foreground sliding past proves camera travel\">Foreground post slides past the frame edge revealing the far wall.</span> <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Blocks unwanted zoom or pan drift\">No zoom, no pan.</span>",
+        "why": "Um único movimento contínuo cria paralaxe 3D real e desfoque cinematográfico natural.",
+        "template": "Single continuous [SLOW DOLLY-IN / SLOW PAN RIGHT / LOCKED-OFF RACK FOCUS], 35mm lens, 180-degree shutter. [FOREGROUND ELEMENT] slides past [BACKGROUND SUBJECT]."
+      },
+      "frameBreakdown": {
+        "t1": 1.2,
+        "c1": "A figura caindo parece um pontinho.",
+        "f1": "assets/frames/l06_1.webp",
+        "t2": 6.8,
+        "c2": "Um rosto preenche o espaço atrás dela.",
+        "f2": "assets/frames/l06_2.webp",
+        "note": "Acompanhe a figura pequena contra o rosto. As duas camadas mudam de tamanho em velocidades distintas."
+      }
     },
     {
       "index": 7,
@@ -449,7 +587,30 @@ window.CATALOG = {
         "O produto parece caro, mas a mão esconde o mecanismo. Como corrigir?",
         "Mova a mão para a borda externa de perfil para que o fecho ou zíper fique livre e bem iluminado."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261225_220838_c6afb04d-8be6-4192-b726-66036dd41f01_c32b03.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261225_220838_c6afb04d-8be6-4192-b726-66036dd41f01_c32b03.mp4",
+      "study": {
+        "whyHeading": "Venda a jaqueta já no primeiro plano",
+        "whyBody": "O zíper preenche a tela antes de vermos a corredora. O tecido laranja é a cor que você acompanha durante todo o comercial. A última composição deixa espaço limpo para o título.",
+        "exercise": "Escolha um detalhe reconhecível do produto. Abra nesse detalhe, mostre em uso e encerre em uma silhueta limpa.",
+        "experiment": "Monte uma versão de 3 planos e teste se o público identifica o produto antes do plano aberto."
+      },
+      "weakVsStrong": {
+        "title": "Evite mãos derretendo em vídeos de produto",
+        "weakHtml": "Close-up of a hand <span class=\"craft-slop\">quickly grabbing a glowing clasp</span> off a table, <span class=\"craft-slop\">fast motion</span>.",
+        "diagnosis": "Pedir para agarrar rápido do zero funde os dedos no objeto e deforma a mesa.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Still macro camera keeps logos sharp\">Locked-off macro 85mm shot.</span> Fingers are <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Pre-established grip prevents finger melt\">already firmly resting on the outer leather edge</span>, gently lowering the flap until the brass clasp clicks shut. <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Directional light reveals material texture\">Soft key light from screen-left.</span>",
+        "why": "Apoiar os dedos previamente em uma superfície sólida impede colapso das mãos e mantém o produto nítido.",
+        "template": "Locked-off 85mm macro shot. Hands already firmly resting on [PRODUCT EDGE] on a dark matte table, slowly demonstrating [SINGLE MECHANISM]. Soft directional key light from screen-left."
+      },
+      "frameBreakdown": {
+        "t1": 0.76,
+        "c1": "O zíper mostra como o tecido fecha.",
+        "f1": "assets/frames/l07_1.webp",
+        "t2": 15.9,
+        "c2": "A silhueta completa identifica a jaqueta.",
+        "f2": "assets/frames/l07_2.webp",
+        "note": "Observe como o laranja guia o olhar do zíper até a corredora."
+      }
     },
     {
       "index": 8,
@@ -499,7 +660,30 @@ window.CATALOG = {
         "Os dois stills alinham perfeitamente, mas o corte ainda dá um solavanco. Por quê?",
         "Confira a velocidade do movimento: uma forma rápida batendo em uma parada parece colisão. Corte quando o primeiro movimento desacelerar."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261225_222333_28d649ba-5a14-4b61-b2d5-aff0f44b60cb_b8eee8.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261225_222333_28d649ba-5a14-4b61-b2d5-aff0f44b60cb_b8eee8.mp4",
+      "study": {
+        "whyHeading": "Transforme uma rocha em um ilhós",
+        "whyBody": "Repare por volta dos 10 segundos. O prompt liga uma pedra ao anel metálico de uma bota. Uma forma circular segura o corte enquanto o mundo muda de escala.",
+        "exercise": "Encontre dois objetos circulares em escalas diferentes. Enquadre-os no mesmo ponto da tela e combine a direção da luz.",
+        "experiment": "Teste o corte sem transição. Antecipe o segundo clipe em dois frames e fique com a versão que parece um único movimento."
+      },
+      "weakVsStrong": {
+        "title": "Trave a geometria para match cuts limpos",
+        "weakHtml": "<span class=\"craft-slop\">Smooth magical cinematic morph</span> from a round boulder into a boot eyelet.",
+        "diagnosis": "Pedir morphing gera fusões borradas em vez de um corte seco de cinema.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Matched center &amp; size hides the hard cut\">Two locked-off shots with identical circle center &amp; diameter.</span> Shot A settles on the round boulder; Shot B opens on the brass eyelet in the <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Zero sideways jump across the edit\">exact same screen position</span> under <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Shared light direction glues both shots\">matching left light</span>.",
+        "why": "Cortar formas alinhadas exatamente no mesmo ponto da tela soa natural e intencional.",
+        "template": "Locked-off centered close-up of [ROUND OBJECT], filling half the frame center. Soft directional light from screen-left. Subtle natural motion only; camera holds completely still."
+      },
+      "frameBreakdown": {
+        "t1": 10.9,
+        "c1": "Uma rocha na crista da montanha.",
+        "f1": "assets/frames/l08_1.webp",
+        "t2": 12.9,
+        "c2": "Um anel metálico na mesma posição da tela.",
+        "f2": "assets/frames/l08_2.webp",
+        "note": "Repare no contorno na emenda. Compare com o exercício mais simples do botão e do relógio."
+      }
     },
     {
       "index": 9,
@@ -549,7 +733,30 @@ window.CATALOG = {
         "O início está sincronizado, mas o arranho continua depois que a mão para. Como corrigir?",
         "Mantenha o início travado, corte a cauda do arranho e deixe um pequeno clique no fim sobre o room tone."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261225_164747_f314cfae-78c7-4eef-94a0-3f595f4c4b4a_891000.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261225_164747_f314cfae-78c7-4eef-94a0-3f595f4c4b4a_891000.mp4",
+      "study": {
+        "whyHeading": "Qual é o som do vidro embaçado?",
+        "whyBody": "Escute antes de assistir. O briefing pede uma mão no vidro molhado, um banquinho de madeira e som direto de locação. O movimento circular dá ao editor de som um ponto exato de sincronia.",
+        "exercise": "Coloque o clipe no mudo. Marque o primeiro contato com o vidro e o instante em que a mão para. Grave um pano úmido em uma janela.",
+        "experiment": "Alinhe sua gravação a essas marcas. Ouça uma vez com som ambiente (room tone) e outra sem, percebendo quando o espaço ganha vida."
+      },
+      "weakVsStrong": {
+        "title": "Use som real em vez de \"áudio dramático\"",
+        "weakHtml": "Hand wiping foggy glass, <span class=\"craft-slop\">epic moody cinematic audio</span>.",
+        "diagnosis": "Adjetivos vagos de áudio geram trilha genérica em vez de realismo tátil.",
+        "strongHtml": "Locked-off medium close-up. Hand wipes a clean arc across fogged glass. <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Dry contact foley sells tactile realism\">SFX: damp skin squeaking on wet glass, clean stop.</span> <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Continuous bed hides dead digital silence\">Ambient: quiet tiled room tone</span> <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Stops generic stock music swells\">(no music)</span>.",
+        "why": "Foley seco de contato + room tone contínuo vendem realismo dez vezes mais do que música de fundo.",
+        "template": "Locked-off shot of [TACTILE ACTION]. SFX: [EXACT CONTACT SOUND] synced to movement. Ambient noise: steady low [ROOM / OUTDOOR TONE]. No music, no subtitles."
+      },
+      "frameBreakdown": {
+        "t1": 1.26,
+        "c1": "Gotas d’água escondem o ambiente.",
+        "f1": "assets/frames/l09_1.webp",
+        "t2": 9.65,
+        "c2": "O plano aberto explica a superfície.",
+        "f2": "assets/frames/l09_2.webp",
+        "note": "Escute a primeira mudança na superfície. O som conta o que acontece antes do plano aberto?"
+      }
     },
     {
       "index": 10,
@@ -599,7 +806,30 @@ window.CATALOG = {
         "O corredor vai para a direita nos dois clipes, mas o portão parece fechar de novo. Por quê?",
         "O segundo clipe começa mais cedo no movimento do que o primeiro terminou. Avance o ponto de entrada até o ângulo do portão bater no corte."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261227_194428_8e90c417-57b8-4a53-9bac-a13635fe2670_cb5f76.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261227_194428_8e90c417-57b8-4a53-9bac-a13635fe2670_cb5f76.mp4",
+      "study": {
+        "whyHeading": "Mantenha uma luta legível",
+        "whyBody": "Três cortes secos deixam pouco tempo para localizar os lutadores. O autor mantém chuva, roupas e danos consistentes para que o público acompanhe toda a ação.",
+        "exercise": "Desenhe três quadros. Posicione atacante e defensor em cada um, marcando a direção da lâmina e onde cada personagem termina.",
+        "experiment": "Pause antes e depois de cada corte. Confira a mão da espada, a direção na tela e o desgaste antes de alterar qualquer parâmetro de estilo."
+      },
+      "weakVsStrong": {
+        "title": "Física de força-reação + eixo de 180°",
+        "weakHtml": "Fighters <span class=\"craft-slop\">clashing epically in chaos</span>, car <span class=\"craft-slop\">crashing fast</span>.",
+        "diagnosis": "\"Caos épico\" transforma objetos sólidos em borracha e inverte a direção esquerda-direita.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Low wide lens makes impacts feel massive\">Low-angle 24mm, locked-off camera, 180-degree shutter.</span> Steel <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Resistance &amp; recoil add real physical mass\">crumples inward with rigid resistance, chassis recoils, sparks scatter with inertia</span>. Subject always travels <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Preserves the 180-degree continuity line\">screen-left to screen-right</span>.",
+        "why": "Verbos de resistência e inércia entregam peso real e a direção fixa protege a continuidade.",
+        "template": "Low-angle 24mm, 180-degree shutter. [SUBJECT] moves screen-left to screen-right; [IMPACT / ACTION] reacts with rigid resistance and inertia. Consistent directional rain and backlight."
+      },
+      "frameBreakdown": {
+        "t1": 1.23,
+        "c1": "Os olhos dizem para onde olhar.",
+        "f1": "assets/frames/l10_1.webp",
+        "t2": 3.76,
+        "c2": "O plano aberto devolve a geografia da cena.",
+        "f2": "assets/frames/l10_2.webp",
+        "note": "Siga o chapéu pelos cortes. Pause quando a câmera sobe e encontre o mesmo lutador de novo."
+      }
     },
     {
       "index": 11,
@@ -651,7 +881,30 @@ window.CATALOG = {
         "As pessoas adivinham na hora. Devo só encurtar o plano 1?",
         "Não: descubra o que entregou o truque (uma alça, o reflexo da mesa) e recorte fora. Encurtar uma pista óbvia ainda estraga a surpresa."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261225_171633_b246df78-bfde-45c0-b629-6d688eed34b0_eb38f7.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261225_171633_b246df78-bfde-45c0-b629-6d688eed34b0_eb38f7.mp4",
+      "study": {
+        "whyHeading": "Um nascer do sol que cabe numa lâmpada",
+        "whyBody": "Um pintor passa a luz do dia com o rolo na parede. O recuo de câmera no final muda completamente o que achávamos que estávamos vendo. Assista ao início de novo sabendo o final.",
+        "exercise": "Escolha um objeto pequeno que pareça uma paisagem bem de perto. Escreva o plano aberto final primeiro e volte de trás para frente.",
+        "experiment": "Faça um corte rascunho com três stills. Dê 4 segundos para a revelação, depois 2. Pergunte a alguém quando entendeu o truque."
+      },
+      "weakVsStrong": {
+        "title": "Bloqueie a revelação de trás para frente",
+        "weakHtml": "Render a <span class=\"craft-slop\">single 10-second 4K shot revealing a painted cup</span> on the first try.",
+        "diagnosis": "Queimar créditos Pro antes de testar o truque entrega a virada no segundo 1 se uma alça aparecer.",
+        "strongHtml": "Generate the <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Free crops from the reveal guarantee 100% match\">03-reveal wide still first</span>, crop 01-macro and 02-edge to test silently for free, animate in <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Test timing cheap before spending Pro credits\">Draft/Fast mode</span>, and <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Spend 4K credits only on the winning cut\">upscale only the approved cut</span>.",
+        "why": "Trabalhar da revelação para trás economiza créditos e garante que a surpresa funcione.",
+        "template": "Wide 35mm shot of [EVERYDAY OBJECT] in [QUIET SETTING], featuring a [MINIATURE DETAIL THAT LOOKS HUGE UP CLOSE]. Low warm side light revealing surface texture."
+      },
+      "frameBreakdown": {
+        "t1": 8.28,
+        "c1": "Um pintor parece mudar o céu.",
+        "f1": "assets/frames/l11_1.webp",
+        "t2": 17.9,
+        "c2": "Um objeto familiar transforma a escala.",
+        "f2": "assets/frames/l11_2.webp",
+        "note": "Observe as faixas coloridas: o plano final dá novo significado a essas mesmas listras."
+      }
     },
     {
       "index": 12,
@@ -703,7 +956,30 @@ window.CATALOG = {
         "As pessoas dizem que os planos estão bonitos, mas não entendem a história. O que quebrou?",
         "Pergunte o que acharam que aconteceu no plano 2. Se perderam a virada, segure o plano de revelação por mais 1 segundo e encurte a preparação."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261224_093451_5f227539-315b-4b83-8b6a-8c32ca7025bf_9c16c4.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261224_093451_5f227539-315b-4b83-8b6a-8c32ca7025bf_9c16c4.mp4",
+      "study": {
+        "whyHeading": "Oito planos em trinta e quatro segundos",
+        "whyBody": "O autor define sete pontos exatos de corte para uma gigante fazendo tarefas domésticas na Escócia. Cada gesto cotidiano dá ritmo familiar à próxima mudança impossível de escala.",
+        "exercise": "Abra uma timeline vertical e marque 4,5 / 9 / 13,5 / 17,5 / 21 / 25,5 e 29 segundos. Compare os cortes planejados com o clipe gerado.",
+        "experiment": "Monte sua sequência de três batidas ao redor de um gesto repetível. Teste no celular sem som antes de exportar."
+      },
+      "weakVsStrong": {
+        "title": "Clipes brutos de IA não são um filme pronto",
+        "weakHtml": "Stitch three <span class=\"craft-slop\">untrimmed raw clips</span>, upscale per-frame with an <span class=\"craft-slop\">image upscaler</span>, export silent.",
+        "diagnosis": "Frames iniciais e finais oscilam, upscalers por imagem piscam e o silêncio expõe cada corte.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Cuts out head &amp; tail generation wobble\">Trim ~10 unstable frames</span> off head/tail, run a <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Prevents frame-to-frame shimmer\">temporal video upscaler</span>, lay continuous <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Glues cuts together seamlessly\">room tone + foley</span>, and unify with one <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Matches color &amp; texture across all shots\">LUT + subtle 35mm grain</span>.",
+        "why": "Aparar pontas, adicionar som e aplicar grão único separam curtas de festival de gerações cruas.",
+        "template": "9:16 vertical, 35mm lens, 24fps. Slow continuous [RISING / TRACKING] move revealing [FINAL PAYOFF] centered in frame. Hold final composition for 1 second. Natural 35mm film grain."
+      },
+      "frameBreakdown": {
+        "t1": 1.53,
+        "c1": "O horizonte define a escala.",
+        "f1": "assets/frames/l12_1.webp",
+        "t2": 18.7,
+        "c2": "O recorte fechado leva a atenção para as mãos.",
+        "f2": "assets/frames/l12_2.webp",
+        "note": "Compare a altura do rosto em cada corte. Qual transição exige mais movimento dos olhos?"
+      }
     },
     {
       "index": 13,
@@ -753,7 +1029,30 @@ window.CATALOG = {
         "O rosto insiste em voltar a ser um render 3D liso. Como corrigir?",
         "Adicione \"flat printed matte paper cutout, visible cardstock grain, no 3D shading\" e reduza a rotação da cabeça."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261227_152552_ffb2dcf0-7069-43be-b888-bc296be22976_fdd607.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261227_152552_ffb2dcf0-7069-43be-b888-bc296be22976_fdd607.mp4",
+      "study": {
+        "whyHeading": "Transforme uma foto real em papel pop-up",
+        "whyBody": "A foto fornece apenas silhueta, formato do cabelo e corte da roupa. Todo o resto é reconstruído como papel fosco recortado com sombras projetadas e profundidade em camadas.",
+        "exercise": "Escolha um retrato limpo e trave um material tátil (papel fosco, feltro ou argila) para impedir o retorno ao CGI 3D liso.",
+        "experiment": "Gere uma cena pop-up de 5 segundos em que as camadas de papel se desdobram com a câmera travada."
+      },
+      "weakVsStrong": {
+        "title": "Trave o material artesanal antes do movimento",
+        "weakHtml": "Cute <span class=\"craft-slop\">3D Pixar paper style</span> character walking in a <span class=\"craft-slop\">magical glowing</span> forest.",
+        "diagnosis": "Misturar \"3D\" com \"papel\" cria pele plástica brilhante e apaga as bordas reais do recorte.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Locks tactile cardstock surface\">Stop-motion matte printed cardstock diorama</span>. Referenced silhouette cut from flat paper with <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Physical shadows prove layered depth\">real tabletop cast shadows</span>. <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Bans glossy CGI drift\">No 3D shading, no glossy skin.</span>",
+        "why": "Nomear fibras de papel, bordas cortadas e sombras de mesa impede o retorno ao CGI liso.",
+        "template": "Stop-motion [MATTE CARDSTOCK / FELT / CLAY] diorama. [SUBJECT] framed in layered cutout scenery with visible cut edges and soft overhead studio shadows. Locked camera, no 3D CGI shading."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "A silhueta em papel recortado define a técnica.",
+        "f1": "assets/frames/l13_1.webp",
+        "t2": 3.5,
+        "c2": "Profundidade em camadas de cartolina se mantém no movimento.",
+        "f2": "assets/frames/l13_2.webp",
+        "note": "Repare nas bordas e sombras projetadas: a textura fosca nunca volta a parecer 3D brilhante."
+      }
     },
     {
       "index": 14,
@@ -803,7 +1102,30 @@ window.CATALOG = {
         "Os pés do novo personagem deslizam pelo chão. Por quê?",
         "Seu prompt contradisse a coreografia original. Remova verbos de ação e escreva \"preserve exact body motion and timing from original video\"."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20260927_091240_36d23a55-d359-4f9e-a5f9-3e5455784d9d_41e700.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20260927_091240_36d23a55-d359-4f9e-a5f9-3e5455784d9d_41e700.mp4",
+      "study": {
+        "whyHeading": "Clone coreografia real em qualquer personagem",
+        "whyBody": "Usar um vídeo fonte para tempo, marcação e movimento de câmera libera você de descrever física do zero: basta reestilizar o personagem e o cenário.",
+        "exercise": "Grave um clipe de 4 segundos no celular com um gesto ou caminhada clara e bom contraste entre sujeito e fundo.",
+        "experiment": "Rode o Motion Transfer mantendo a câmera fonte travada e troque apenas figurino e paleta de luz."
+      },
+      "weakVsStrong": {
+        "title": "Preserve a mecânica original no Motion Transfer",
+        "weakHtml": "Make the dancer <span class=\"craft-slop\">do cool epic flips and dramatic camera spins</span> in a cyber outfit.",
+        "diagnosis": "Contradizer o movimento do vídeo fonte quebra o rastreamento e faz os pés escorregarem.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Locks body mechanics &amp; timing\">Use original video as fixed source for camera, framing, choreography, and timing.</span> Replace lead performer with <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Restyles look without breaking physics\">@Hero in matte charcoal coat</span>. Preserve exact ground contact.",
+        "why": "Deixar o vídeo fonte cuidar de 100% da física libera o modelo para focar em roupa e iluminação.",
+        "template": "Use original video as the fixed source for camera movement, framing, choreography, and timing. Replace performer with [@HERO] wearing [OUTFIT]. Keep background and lighting direction locked."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "A marcação fonte trava a postura do ator.",
+        "f1": "assets/frames/l14_1.webp",
+        "t2": 3.5,
+        "c2": "O personagem reestilizado preserva tempo e peso.",
+        "f2": "assets/frames/l14_2.webp",
+        "note": "Assista aos pés e ombros em meia velocidade: o movimento real elimina a flutuação artificial."
+      }
     },
     {
       "index": 15,
@@ -853,7 +1175,30 @@ window.CATALOG = {
         "As linhas do fundo ficam tremendo como chiado estático. Como corrigir?",
         "Adicione \"locked-off static camera, steady background ink lines, only foreground fish move slowly\"."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261007_121344_279d59fd-39f0-4c10-84e6-f453ca369e97_62f81d.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261007_121344_279d59fd-39f0-4c10-84e6-f453ca369e97_62f81d.mp4",
+      "study": {
+        "whyHeading": "Anime nanquim denso sem derreter linhas",
+        "whyBody": "Mundos planos desenhados à mão sobrevivem ao movimento quando você restringe a ação a correntes suaves e mantém a espessura da linha uniforme em todos os frames.",
+        "exercise": "Descreva a técnica exata (traços finos de nanquim, pontilhismo, guache chapado) e proíba sombras 3D ou órbitas de câmera.",
+        "experiment": "Anime um still ilustrado com paralaxe sutil e verifique se os contornos finos vibram."
+      },
+      "weakVsStrong": {
+        "title": "Impeça linhas densas de nanquim de vibrarem",
+        "weakHtml": "Camera <span class=\"craft-slop\">flies rapidly through a detailed 3D hand-drawn</span> coral reef, <span class=\"craft-slop\">bokeh depth of field</span>.",
+        "diagnosis": "Câmera rápida e bokeh fazem traços finos ferverem em ruído estático.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Prevents line boil on fine ink\">Locked-off static camera.</span> Flat hand-drawn ink and gouache coral world in pink and teal. <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Localized motion keeps 80% of lines crisp\">Only tiny fish and sea fans drift gently</span>. <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Preserves authentic 2D flatness\">No 3D shading, no lens blur.</span>",
+        "why": "Travando a câmera e animando detalhes suaves, o nanquim fino permanece nítido.",
+        "template": "Locked-off static camera. Flat hand-drawn [INK / GOUACHE] illustration of [WORLD] in [2-COLOR PALETTE]. Subtle gentle motion only in [SMALL ELEMENT]. Crisp uniform linework, no 3D shading."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "Linhas finas de nanquim emolduram o recife.",
+        "f1": "assets/frames/l15_1.webp",
+        "t2": 3.5,
+        "c2": "Vida sutil se move enquanto os contornos seguem firmes.",
+        "f2": "assets/frames/l15_2.webp",
+        "note": "Foque nos traços do fundo. A câmera travada impede que o desenho vibre."
+      }
     },
     {
       "index": 16,
@@ -903,7 +1248,30 @@ window.CATALOG = {
         "O duelo parece lento e flutuante. O que está faltando?",
         "Corte 15 a 20 frames do início de cada clipe para que cada corte caia diretamente dentro do movimento."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261227_155454_d26c06cb-fcd7-42ba-9e61-91915f762896_2a3ab4.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261227_155454_d26c06cb-fcd7-42ba-9e61-91915f762896_2a3ab4.mp4",
+      "study": {
+        "whyHeading": "Dando ritmo a um duelo de anime em 37 cortes",
+        "whyBody": "Lutas longas falham quando pedidas em um único clipe. Quebrar o duelo em batidas rápidas de 1 a 2 segundos com cortes secos mantém anatomia e geografia nítidas.",
+        "exercise": "Faça storyboard de 4 batidas: postura na chuva, macro da empunhadura, flash de impacto e silhueta final.",
+        "experiment": "Gere cada batida como um clipe de 3 segundos separado e corte para 1,2s a 1,8s no pico do movimento."
+      },
+      "weakVsStrong": {
+        "title": "Divida duelos de anime em batidas curtas",
+        "weakHtml": "One <span class=\"craft-slop\">15-second continuous epic anime sword fight with 50 moves</span> in the dark.",
+        "diagnosis": "Prompts longos de luta criam lâminas de borracha, braços extras e perda de orientação.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Short focused beat keeps anatomy clean\">3-second hard-cut beat.</span> Low wide angle on rain-slick courtyard. <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Fixed left/right protects 180-degree line\">Fighter A screen-left, Fighter B screen-right</span>. Blades clash with <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Backlit silhouettes read instantly in night rain\">stark white sparks and silver rim light</span>.",
+        "why": "Gerar batidas enxutas de 3s e cortar para 1,5s no impacto traz intensidade real de sakuga.",
+        "template": "Hand-drawn 2D anime sakuga, 3-second beat. [FIGHTER A] on screen-left clashes with [FIGHTER B] on screen-right in [WEATHER]. Hard silhouette rim light, crisp sparks, locked screen direction."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "Postura aberta na chuva define as posições.",
+        "f1": "assets/frames/l16_1.webp",
+        "t2": 3.5,
+        "c2": "Corte seco rápido cai direto no choque das lâminas.",
+        "f2": "assets/frames/l16_2.webp",
+        "note": "Cortes curtos mantêm os dois espadachins legíveis mesmo sob chuva intensa."
+      }
     },
     {
       "index": 17,
@@ -953,7 +1321,30 @@ window.CATALOG = {
         "Está parecendo arte de fantasia genérica de IA em vez de filme. Como corrigir?",
         "Apague \"magical glowing surrealism\" e troque por luz real: \"overhead fluorescent tube, scuffed metal, subtle film grain\"."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261225_132232_d1e2fc53-a33d-48b7-81dd-fe5aa3ac53bc_c422c1.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261225_132232_d1e2fc53-a33d-48b7-81dd-fe5aa3ac53bc_c422c1.mp4",
+      "study": {
+        "whyHeading": "Construção de mundo em 9:16 vertical",
+        "whyBody": "O surrealismo funciona melhor quando o impossível é filmado como documentário real: enquadramento firme, luz prática e uma metáfora visual clara por plano.",
+        "exercise": "Escolha uma premissa impossível (uma fábrica que engarrafa sonhos) e ancore em texturas industriais comuns: potes de vidro, esteiras, lâmpadas fluorescentes.",
+        "experiment": "Monte uma sequência vertical de 3 planos em que cada corte aproxima mais do mecanismo surreal."
+      },
+      "weakVsStrong": {
+        "title": "Filme o surrealismo como documentário real",
+        "weakHtml": "<span class=\"craft-slop\">Trippy neon glowing magical surreal dreamworld</span> floating in space, <span class=\"craft-slop\">8K fantasy</span>.",
+        "diagnosis": "Termos neon genéricos geram protetores de tela sem nenhum peso emocional.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Vertical framing built for phone screens\">9:16 vertical 35mm film shot.</span> Dim vintage factory where <span class=\"craft-good\" tabindex=\"0\" data-tip=\"One clear surreal hook\">glowing clouds are sealed inside glass jars</span> on a <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Mundane physical materials sell the illusion\">scuffed brass conveyor under warm tungsten lamps</span>.",
+        "why": "Ancorar uma ideia impossível em materiais empoeirados e táteis torna o surrealismo inesquecível.",
+        "template": "9:16 vertical 35mm film shot. Inside a dimly lit [MUNDANE LOCATION], [ONE IMPOSSIBLE SURREAL MECHANISM] runs on [TACTILE MATERIAL]. Practical [LIGHT SOURCE], slow dolly-in, subtle film grain."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "Textura industrial real prende o olhar.",
+        "f1": "assets/frames/l17_1.webp",
+        "t2": 3.5,
+        "c2": "Mecanismo surreal se lê na hora em 9:16.",
+        "f2": "assets/frames/l17_2.webp",
+        "note": "Luz prática de tungstênio e latão fazem uma fábrica impossível parecer real."
+      }
     },
     {
       "index": 18,
@@ -1003,7 +1394,30 @@ window.CATALOG = {
         "O casaco da cena 2 mudou de tecido e corte. Como evitar?",
         "Use a mesma referência de figurino em todas as cenas e descreva um detalhe estrutural concreto (formato da lapela, fileira de botões, comprimento da barra)."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261130_124547_b7493856-2d3c-4745-bb0b-ff20cef6b368_a2f6ea.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261130_124547_b7493856-2d3c-4745-bb0b-ff20cef6b368_a2f6ea.mp4",
+      "study": {
+        "whyHeading": "Dirija um filme de moda de luxo em 3 cenas",
+        "whyBody": "Filmes de moda feitos com IA ficam coesos quando uma cor marcante, uma silhueta principal e um adereço recorrente conectam todas as três cenas.",
+        "exercise": "Trave o still principal e o adereço primeiro, depois escreva três locações distintas compartilhando a mesma luz suave direcional.",
+        "experiment": "Exporte um corte de 12 segundos com 3 cenas e verifique se a textura da roupa bate em todas."
+      },
+      "weakVsStrong": {
+        "title": "Mantenha a mesma campanha em cenas de moda",
+        "weakHtml": "Stylish model in <span class=\"craft-slop\">trendy luxury outfits in various aesthetic places</span>, cinematic fashion.",
+        "diagnosis": "Descrições abertas de figurino mudam o corte e o tecido a cada corte.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"One hero silhouette across all 3 scenes\">@Model wearing ivory structured double-breasted coat</span> beside an <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Recurring motif glues the spot\">oversized black swan</span>. Soft overcast editorial daylight, <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Restrained motion reads as luxury\">slow breeze in coat hem, gentle dolly-right</span>.",
+        "why": "Travar silhueta, motivo visual e temperatura de luz unifica todas as cenas.",
+        "template": "Editorial fashion film. [@MODEL] wearing [EXACT GARMENT SILHOUETTE & COLOR] beside [SIGNATURE PROP] in [LOCATION]. Soft overcast light, slow wind in fabric, smooth lateral dolly."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "Close inicial trava tecido e paleta da peça.",
+        "f1": "assets/frames/l18_1.webp",
+        "t2": 3.5,
+        "c2": "Plano aberto carrega a mesma silhueta e adereço.",
+        "f2": "assets/frames/l18_2.webp",
+        "note": "Acompanhe a textura do casaco e a temperatura de cor pelo corte."
+      }
     },
     {
       "index": 19,
@@ -1053,7 +1467,30 @@ window.CATALOG = {
         "Os rostos dos dois se fundiram na metade do plano. Como corrigir?",
         "Abra o enquadramento para um plano médio duplo, separe claramente esquerda vs direita e reduza o movimento de câmera."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261227_040307_db7d37e6-9c13-4560-9bfd-99e7d9b2be0c_1c72a8.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261227_040307_db7d37e6-9c13-4560-9bfd-99e7d9b2be0c_1c72a8.mp4",
+      "study": {
+        "whyHeading": "Dirija atores marcados e cenários próprios",
+        "whyBody": "Cenas de grupo quebram quando você descreve quatro pessoas em texto corrido. Tags nomeadas (`@char`, `@loc`) travam cada ator e cenário em seu espaço.",
+        "exercise": "Atribua uma referência limpa para cada personagem e uma imagem aberta para o cenário antes de escrever diálogo ou ação.",
+        "experiment": "Encene uma interação de 2 personagens em cenário marcado e confirme que nenhum rosto troca de pessoa."
+      },
+      "weakVsStrong": {
+        "title": "Bloqueie múltiplos personagens antes da ação",
+        "weakHtml": "A host and guest <span class=\"craft-slop\">talking and walking around excitedly</span> in a crowded alien stadium.",
+        "diagnosis": "Prompts sem âncoras espaciais misturam rostos, trocam roupas e embaraçam braços.",
+        "strongHtml": "Medium wide broadcast shot inside <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Dedicated set reference\">@Arena</span>. <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Explicit spatial separation stops face bleed\">@Host on screen-left gestures to crowd; @Guest on screen-right reacts with a smirk.</span> Steady camera, distinct rim light.",
+        "why": "Separar atores com tags em esquerda e direita evita vazamento de identidade.",
+        "template": "Medium two-shot inside [@SET]. [@CHAR_A] stands on screen-left doing [ACTION A]; [@CHAR_B] stands on screen-right doing [ACTION B]. Steady camera, clear separation between faces."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "Cenário marcado define esquerda e direita.",
+        "f1": "assets/frames/l19_1.webp",
+        "t2": 3.5,
+        "c2": "Ambos os personagens preservam identidade em movimento.",
+        "f2": "assets/frames/l19_2.webp",
+        "note": "Observe rosto e roupa de cada um em separado: o bloqueio espacial evita mistura."
+      }
     },
     {
       "index": 20,
@@ -1103,7 +1540,30 @@ window.CATALOG = {
         "A câmera volta para o nível dos olhos após 2 segundos. Como corrigir?",
         "Comece o prompt de I2V com \"Static locked-off oblique low-angle rig. Camera does not move or level out.\""
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261224_205055_22c1e63a-d492-41d3-9df8-4818b3c6bdbf_1bffc6.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261224_205055_22c1e63a-d492-41d3-9df8-4818b3c6bdbf_1bffc6.mp4",
+      "study": {
+        "whyHeading": "Sustente um retrato em ângulo oblíquo extremo",
+        "whyBody": "Modelos de IA tendem ao enquadramento chato na altura dos olhos, a menos que você ancore a câmera em um ponto físico (\"abaixo do nariz, apontando para cima pela bochecha esquerda\").",
+        "exercise": "Troque termos vagos como \"ângulo dramático\" por altura exata da lente, inclinação e o que ocupa a borda do primeiro plano.",
+        "experiment": "Gere o mesmo retrato na altura dos olhos e em ângulo oblíquo baixo; compare o quanto a tensão muda."
+      },
+      "weakVsStrong": {
+        "title": "Ancore ângulos extremos em coordenadas físicas",
+        "weakHtml": "Portrait with a <span class=\"craft-slop\">super dramatic cool angle</span> and epic mood.",
+        "diagnosis": "\"Ângulo dramático\" quase sempre volta para a altura segura dos olhos.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Physical landmark forces real perspective\">Oblique low-angle camera below the chin, aiming steeply up past the left cheek.</span> <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Stops camera from leveling back out\">Locked-off oblique rig — camera does not level out.</span> Subtle wind in hair.",
+        "why": "Coordenadas anatômicas forçam perspectiva marcante e travar a câmera mantém o ângulo em movimento.",
+        "template": "Oblique [LOW / HIGH]-angle shot positioned [PHYSICAL LANDMARK], tilted toward [DIRECTION]. Locked-off camera rig that never levels out. [SUBTLE SUBJECT MOTION], strong directional rim light."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "Ângulo oblíquo extremo abaixo do queixo.",
+        "f1": "assets/frames/l20_1.webp",
+        "t2": 3.5,
+        "c2": "O suporte travado segura a inclinação sem nivelar.",
+        "f2": "assets/frames/l20_2.webp",
+        "note": "Observe horizonte e mandíbula: travar a câmera preserva a tensão durante todo o plano."
+      }
     },
     {
       "index": 21,
@@ -1153,7 +1613,30 @@ window.CATALOG = {
         "Está parecendo um filtro vetorial liso em vez de lápis real. Como corrigir?",
         "Adicione \"uneven hand-drawn graphite lines on textured paper, subtle 12fps animation cadence, no smooth digital shading\"."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261225_214426_b30aca8d-1949-4a73-b4a6-ca7ac1aeb2db_80ce15.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261225_214426_b30aca8d-1949-4a73-b4a6-ca7ac1aeb2db_80ce15.mp4",
+      "study": {
+        "whyHeading": "Mantenha vivos os traços soltos a lápis",
+        "whyBody": "Animação em papel e lápis parece feita à mão quando você permite leve vibração na linha (sensação de 12fps) em vez de interpolação lisa de 60fps.",
+        "exercise": "Especifique grão do papel, cor do lápis (grafite marrom escuro), contornos abertos e zero degradês digitais.",
+        "experiment": "Anime um instante calmo de 4 segundos e cheque se a textura do papel permanece estável no fundo."
+      },
+      "weakVsStrong": {
+        "title": "Preserve a cadência artesanal em lápis 2D",
+        "weakHtml": "<span class=\"craft-slop\">Smooth 60fps 4K cartoon pencil style</span> character looking out a window.",
+        "diagnosis": "Interpolação lisa de 60fps mata a textura do papel e parece filtro barato.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Specifies exact physical medium\">Loose hand-drawn dark brown graphite on warm textured paper.</span> Open sketchy contours, unpainted negative space, <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Authentic 2D frame cadence\">subtle 12fps line boil</span>. No 3D shading or digital gradients.",
+        "why": "Valorizar papel texturizado, traço aberto e ritmo 12fps faz parecer desenhado por um artista.",
+        "template": "Loose hand-drawn 2D [GRAPHITE / INK] animation on warm textured paper. Uneven sketchy contours, unpainted background space. [QUIET HUMAN GESTURE]. Subtle 12fps line boil, zero 3D shading."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "Contornos irregulares de grafite em papel quente.",
+        "f1": "assets/frames/l21_1.webp",
+        "t2": 3.5,
+        "c2": "Movimento sutil mantém a cadência artesanal.",
+        "f2": "assets/frames/l21_2.webp",
+        "note": "Repare no grão do papel e nos contornos abertos que dão calor humano ao 2D."
+      }
     },
     {
       "index": 22,
@@ -1203,7 +1686,30 @@ window.CATALOG = {
         "O flash de impacto não disparou ou ficou borrado. Como corrigir?",
         "Especifique o segundo exato (\"at 2.2s, hard flash to pure white background with stark black ink silhouettes\") e aperte o corte ao redor."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261215_031245_497fbba7-3b16-4ec7-ad37-1c12e153aed5_a8b462.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261215_031245_497fbba7-3b16-4ec7-ad37-1c12e153aed5_a8b462.mp4",
+      "study": {
+        "whyHeading": "Acione linhas de velocidade sakuga no impacto",
+        "whyBody": "Impact frames funcionam porque o contraste estala por 2 a 4 frames no exato contato: silhuetas puras em preto e branco antes de voltar à cor.",
+        "exercise": "Posicione o gatilho em um timestamp exato (ex.: \"at 2.5s, two monochrome ink impact frames\") em vez de pedir \"caos explosivo\".",
+        "experiment": "Avance frame a frame na colisão para garantir que a silhueta funcione sozinha em um único quadro."
+      },
+      "weakVsStrong": {
+        "title": "Dispare impact frames no pico exato",
+        "weakHtml": "Anime warrior <span class=\"craft-slop\">attacks with crazy flashing lights and epic chaos</span>.",
+        "diagnosis": "\"Flashes caóticos\" transformam o clipe inteiro em borrão ilegível.",
+        "strongHtml": "Dark flooded clock tower. 0–2s wind-up; <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Exact timestamp triggers crisp flash\">at 2.2s, two stark black-and-white ink impact frames with radial speed lines</span>; 2.4–5s <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Color snap sells explosive force\">instant return to color as water erupts</span>.",
+        "why": "Isolar 2 a 3 quadros monocromáticos exatamente no impacto cria o soco visual do sakuga.",
+        "template": "2D anime sakuga in dark [LOCATION]. 0–2s [WIND-UP]. At [TIMESTAMP], two stark black-and-white ink impact frames with radial speed lines, then instant snap back to full color for [SHOCKWAVE]."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "Ambiente escuro e contrastado cria tensão.",
+        "f1": "assets/frames/l22_1.webp",
+        "t2": 3.5,
+        "c2": "Impact frames monocromáticos estalam no contato.",
+        "f2": "assets/frames/l22_2.webp",
+        "note": "Avance em meia velocidade para ver como o preto e branco amplifica a força do golpe."
+      }
     },
     {
       "index": 23,
@@ -1253,7 +1759,30 @@ window.CATALOG = {
         "Parece um vídeo moderno com filtro preto e branco. Por quê?",
         "Revise luz e enquadramento: adicione \"1940s 35mm silver-halide film, hard tungsten key light, deep blacks, subtle halation, classic locked tripod\"."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261226_075138_6195ad93-4bae-4cc9-b468-b80388bbb8fe_2e476b.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261226_075138_6195ad93-4bae-4cc9-b468-b80388bbb8fe_2e476b.mp4",
+      "study": {
+        "whyHeading": "Recrie filme monocromático dos anos 1940",
+        "whyBody": "Preto e branco autêntico não é vídeo moderno dessaturado: exige luz dura de tungstênio, pretos profundos de prata, halation e figurino de época.",
+        "exercise": "Peça a iluminação da época (\"1940s silver gelatin 35mm, hard overhead tungsten key, soft lens halation\") em vez de apenas \"filtro preto e branco\".",
+        "experiment": "Compare um clipe colorido dessaturado com um prompt P&B nativo e observe a densidade das sombras e o grão."
+      },
+      "weakVsStrong": {
+        "title": "Construa P&B dos anos 1940 com luz, não filtro",
+        "weakHtml": "People dancing in an old room, <span class=\"craft-slop\">black and white filter, vintage vibes</span>.",
+        "diagnosis": "Filtros cinza deixam a luz moderna chapada e as sombras lavadas.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Locks real monochrome contrast curve\">1940s 35mm silver-halide black-and-white film.</span> Smoky wooden dance hall lit by <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Hard key + backlight haze carves silhouettes\">hard overhead tungsten lamps</span>, deep velvety blacks, subtle halation, <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Period-accurate camera grammar\">locked classic tripod</span>.",
+        "why": "Luz dura de tungstênio, neblina em contra-luz e enquadramento clássico vendem autenticidade de época.",
+        "template": "Live-action 1940s 35mm silver-halide black-and-white film inside [PERIOD LOCATION]. [SUBJECTS] in authentic 1940s wardrobe under hard overhead tungsten key light, deep blacks, subtle halation, steady tripod."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "Luz dura de tungstênio recorta silhuetas dos anos 40.",
+        "f1": "assets/frames/l23_1.webp",
+        "t2": 3.5,
+        "c2": "Pretos profundos de prata preservam autenticidade.",
+        "f2": "assets/frames/l23_2.webp",
+        "note": "Compare densidade de sombra e grão com um filtro cinza comum."
+      }
     },
     {
       "index": 24,
@@ -1303,7 +1832,30 @@ window.CATALOG = {
         "A câmera dá uma travada no meio do trajeto. Como corrigir?",
         "Peça \"one constant, uniform slow forward glide, no pauses, no speed ramps\" e corte eventuais quadros instáveis nas pontas."
       ],
-      "webVideo": "assets/videos_web/vid_hf_20261224_115052_69d12424-2f90-4fcc-88e9-f90bdff307b3_48ebf4.mp4"
+      "webVideo": "assets/videos_web/vid_hf_20261224_115052_69d12424-2f90-4fcc-88e9-f90bdff307b3_48ebf4.mp4",
+      "study": {
+        "whyHeading": "Construa um plano-sequência fluido sem cortes",
+        "whyBody": "Um one-take contínuo funciona quando a câmera passa por elementos naturais de primeiro plano (fumaça, folhas, portas) que escondem transições de espaço.",
+        "exercise": "Planeje um único trajeto contínuo com 2 passagens de primeiro plano por trás das quais o ambiente evolui.",
+        "experiment": "Assista ao plano-sequência no mudo e verifique se a velocidade da câmera fica uniforme do segundo 0 ao fim."
+      },
+      "weakVsStrong": {
+        "title": "Conecte planos-sequência com passagens frontais",
+        "weakHtml": "A <span class=\"craft-slop\">magical morphing continuous camera flying everywhere</span> with smooth transitions.",
+        "diagnosis": "Morphing no ar borra os sujeitos e quebra a noção de espaço.",
+        "strongHtml": "<span class=\"craft-good\" tabindex=\"0\" data-tip=\"Constant speed hides the spatial shift\">One constant slow forward glide, uniform speed.</span> Camera passes through <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Natural wipe masks environment change\">drifting golden leaves in foreground</span> to reveal lantern-lit valley beyond. <span class=\"craft-good\" tabindex=\"0\" data-tip=\"Matching light glues both spaces\">Consistent warm sunset light, zero hard cuts.</span>",
+        "why": "Velocidade uniforme e passagens naturais de primeiro plano fazem o one-take parecer filmado em grua.",
+        "template": "One continuous flowing sequence, constant slow forward camera glide. Lens passes through [FOREGROUND WIPE: leaves / mist / doorway] revealing [NEW SCENE] under matching [LIGHTING]. Uniform speed, zero hard cuts."
+      },
+      "frameBreakdown": {
+        "t1": 1,
+        "c1": "Deslize inicial estabelece velocidade constante.",
+        "f1": "assets/frames/l24_1.webp",
+        "t2": 3.5,
+        "c2": "Passagem de primeiro plano conecta espaços sem cortes.",
+        "f2": "assets/frames/l24_2.webp",
+        "note": "Observe a velocidade na transição: movimento uniforme faz o plano-sequência parecer natural."
+      }
     }
   ],
   "filmLinks": [
